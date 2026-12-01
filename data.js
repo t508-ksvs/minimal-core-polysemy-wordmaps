@@ -866,6 +866,37 @@ window.POLYSEMY_DATA = {
       ]
     },
     {
+      "slug": "part",
+      "word": "part",
+      "concept": "從整體切出的一份 → 部分、角色、分開",
+      "image": "assets/AG_part_43.webp",
+      "alt": "part 一字多義教學圖（4:3 極簡字根版）：部分零件、地區區域、角色本分與分開道別。",
+      "width": 1200,
+      "height": 896,
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "part"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 ViewBoard 四字聚焦版（part / participate / particularly / apart）",
+          "image": "assets/AG_part_16x9_v2.webp",
+          "alt": "part 16:9 ViewBoard 大屏教學圖：聚焦 part、participate、particularly 與 apart 四個字的核心意象、搭配詞（含 tell apart）與例句。",
+          "width": 1376,
+          "height": 768
+        },
+        {
+          "label": "CG Part 字族延伸圖（部分、角色與參與）",
+          "image": "assets/CG_part_family_16x9.webp",
+          "alt": "CG Part 字族教學圖：整理 part（部分零件、角色職責、分開道別）、participate、particular 與 particularly 字族延伸。",
+          "width": 1672,
+          "height": 941
+        }
+      ]
+    },
+    {
       "slug": "point",
       "word": "point",
       "concept": "",
