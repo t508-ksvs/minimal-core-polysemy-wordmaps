@@ -12,6 +12,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "account"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解筆記補充版",
+          "image": "assets/CG_account_supp.webp",
+          "alt": "account 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1122,
+          "height": 1402
+        }
       ]
     },
     {
@@ -24,6 +33,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "acquire"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解筆記補充版",
+          "image": "assets/CG_acquire_supp.webp",
+          "alt": "acquire 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1792,
+          "height": 2400
         }
       ]
     },
@@ -38,6 +56,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "address"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_address_supp.webp",
+          "alt": "address 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1401,
+          "height": 1123
+        }
       ]
     },
     {
@@ -50,6 +77,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "appeal"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 詳解補充版",
+          "image": "assets/CG_appeal_supp.webp",
+          "alt": "appeal 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1672,
+          "height": 941
         }
       ]
     },
@@ -64,6 +100,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "apply"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解筆記補充版",
+          "image": "assets/CG_apply_supp.webp",
+          "alt": "apply 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1310,
+          "height": 1201
+        }
       ]
     },
     {
@@ -76,6 +121,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "article"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 詳解補充版",
+          "image": "assets/CG_article_supp.webp",
+          "alt": "article 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1672,
+          "height": 941
         }
       ]
     },
@@ -90,6 +144,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "attraction"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_attraction_supp.webp",
+          "alt": "attraction 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1200,
+          "height": 896
+        }
       ]
     },
     {
@@ -102,6 +165,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "award"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_award_supp.webp",
+          "alt": "award 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
         }
       ]
     },
@@ -142,6 +214,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "blanket"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_blanket_supp.webp",
+          "alt": "blanket 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
+        }
       ]
     },
     {
@@ -154,6 +235,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "board"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_board_supp.webp",
+          "alt": "board 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1536,
+          "height": 1024
         }
       ]
     },
@@ -168,6 +258,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "break"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_break_supp.webp",
+          "alt": "break 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
+        }
       ]
     },
     {
@@ -180,6 +279,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "charge"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_charge_supp.webp",
+          "alt": "charge 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1402,
+          "height": 1122
         }
       ]
     },
@@ -194,6 +302,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "commit"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 詳解補充版",
+          "image": "assets/CG_commit_supp.webp",
+          "alt": "commit 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1672,
+          "height": 941
+        }
       ]
     },
     {
@@ -206,6 +323,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "company"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_company_supp.webp",
+          "alt": "company 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
         }
       ]
     },
@@ -228,6 +354,15 @@ window.POLYSEMY_DATA = {
           "label": "名詞搭配",
           "text": "good conduct"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 詳解補充版",
+          "image": "assets/CG_conduct_supp.webp",
+          "alt": "conduct 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1672,
+          "height": 941
+        }
       ]
     },
     {
@@ -240,6 +375,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "consume"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_consume_supp.webp",
+          "alt": "consume 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1536,
+          "height": 1024
         }
       ]
     },
@@ -280,6 +424,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "contribute"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_contribute_supp.webp",
+          "alt": "contribute 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
+        }
       ]
     },
     {
@@ -292,6 +445,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "cover"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_cover_supp.webp",
+          "alt": "cover 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1341,
+          "height": 1173
         }
       ]
     },
@@ -328,6 +490,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "culture"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_culture_supp.webp",
+          "alt": "culture 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
+        }
       ]
     },
     {
@@ -340,6 +511,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "current"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 詳解補充版",
+          "image": "assets/CG_current_supp.webp",
+          "alt": "current 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1672,
+          "height": 941
         }
       ]
     },
@@ -354,6 +534,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "deal"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解筆記補充版",
+          "image": "assets/CG_deal_supp.webp",
+          "alt": "deal 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1198,
+          "height": 1313
+        }
       ]
     },
     {
@@ -366,6 +555,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "default"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_default_supp.webp",
+          "alt": "default 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1536,
+          "height": 1024
         }
       ]
     },
@@ -380,6 +578,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "deliver"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解筆記補充版",
+          "image": "assets/CG_deliver_supp.webp",
+          "alt": "deliver 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1198,
+          "height": 1313
+        }
       ]
     },
     {
@@ -392,6 +599,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "domestic"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_domestic_supp.webp",
+          "alt": "domestic 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
         }
       ]
     },
@@ -406,6 +622,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "drive"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_drive_supp.webp",
+          "alt": "drive 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
+        }
       ]
     },
     {
@@ -418,6 +643,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "due"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解筆記補充版",
+          "image": "assets/CG_due_supp.webp",
+          "alt": "due 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1024,
+          "height": 1536
         }
       ]
     },
@@ -432,6 +666,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "exhaust"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_exhaust_supp.webp",
+          "alt": "exhaust 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
+        }
       ]
     },
     {
@@ -444,6 +687,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "exhibit"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_exhibit_supp.webp",
+          "alt": "exhibit 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
         }
       ]
     },
@@ -458,6 +710,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "explode"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_explode_supp.webp",
+          "alt": "explode 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1402,
+          "height": 1122
+        }
       ]
     },
     {
@@ -470,6 +731,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "fall"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 詳解補充版",
+          "image": "assets/CG_fall_supp.webp",
+          "alt": "fall 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1672,
+          "height": 941
         }
       ]
     },
@@ -484,6 +754,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "fight"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_fight_supp.webp",
+          "alt": "fight 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
+        }
       ]
     },
     {
@@ -496,6 +775,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "figure"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_figure_supp.webp",
+          "alt": "figure 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1402,
+          "height": 1122
         }
       ]
     },
@@ -510,6 +798,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "firm"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解筆記補充版",
+          "image": "assets/CG_firm_supp.webp",
+          "alt": "firm 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1198,
+          "height": 1313
+        }
       ]
     },
     {
@@ -523,6 +820,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "fit"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_fit_supp.webp",
+          "alt": "fit 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
+        }
       ]
     },
     {
@@ -535,6 +841,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "fold"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_fold_supp.webp",
+          "alt": "fold 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
         }
       ]
     },
@@ -562,6 +877,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "free"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_free_supp.webp",
+          "alt": "free 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
+        }
       ]
     },
     {
@@ -574,6 +898,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "gap"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_gap_supp.webp",
+          "alt": "gap 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
         }
       ]
     },
@@ -588,6 +921,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "get"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 詳解補充版",
+          "image": "assets/CG_get_supp.webp",
+          "alt": "get 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1672,
+          "height": 941
+        }
       ]
     },
     {
@@ -600,6 +942,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "grow"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 詳解補充版",
+          "image": "assets/CG_grow_supp.webp",
+          "alt": "grow 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1672,
+          "height": 941
         }
       ]
     },
@@ -641,6 +992,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "hollow"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_hollow_supp.webp",
+          "alt": "hollow 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
+        }
       ]
     },
     {
@@ -654,6 +1014,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "identify"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_identify_supp.webp",
+          "alt": "identify 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
+        }
       ]
     },
     {
@@ -666,6 +1035,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "interest"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 詳解補充版",
+          "image": "assets/CG_interest_supp.webp",
+          "alt": "interest 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1672,
+          "height": 941
         }
       ]
     },
@@ -693,6 +1071,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "issue"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解筆記補充版",
+          "image": "assets/CG_issue_supp.webp",
+          "alt": "issue 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1181,
+          "height": 1331
+        }
       ]
     },
     {
@@ -705,6 +1092,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "item"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_item_supp.webp",
+          "alt": "item 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
         }
       ]
     },
@@ -732,6 +1128,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "lie"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 詳解補充版",
+          "image": "assets/CG_lie_supp.webp",
+          "alt": "lie 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1672,
+          "height": 941
+        }
       ]
     },
     {
@@ -758,6 +1163,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "luxury"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_luxury_supp.webp",
+          "alt": "luxury 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
+        }
       ]
     },
     {
@@ -770,6 +1184,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "matter"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_matter_supp.webp",
+          "alt": "matter 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
         }
       ]
     },
@@ -798,6 +1221,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "modest"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_modest_supp.webp",
+          "alt": "modest 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
+        }
       ]
     },
     {
@@ -810,6 +1242,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "object"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 詳解補充版",
+          "image": "assets/CG_object_supp.webp",
+          "alt": "object 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1672,
+          "height": 941
         }
       ]
     },
@@ -837,6 +1278,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "opposite"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_opposite_supp.webp",
+          "alt": "opposite 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
+        }
       ]
     },
     {
@@ -862,6 +1312,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "over"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_over_supp.webp",
+          "alt": "over 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1536,
+          "height": 1024
         }
       ]
     },
@@ -907,6 +1366,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "point"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 詳解補充版",
+          "image": "assets/CG_point_supp.webp",
+          "alt": "point 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1672,
+          "height": 941
+        }
       ]
     },
     {
@@ -919,6 +1387,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "practice"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解筆記補充版",
+          "image": "assets/CG_practice_supp.webp",
+          "alt": "practice 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1202,
+          "height": 1309
         }
       ]
     },
@@ -933,6 +1410,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "present"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解筆記補充版",
+          "image": "assets/CG_present_supp.webp",
+          "alt": "present 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1195,
+          "height": 1316
+        }
       ]
     },
     {
@@ -945,6 +1431,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "pretty"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解筆記補充版",
+          "image": "assets/CG_pretty_supp.webp",
+          "alt": "pretty 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1198,
+          "height": 1313
         }
       ]
     },
@@ -959,6 +1454,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "rather"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解筆記補充版",
+          "image": "assets/CG_rather_supp.webp",
+          "alt": "rather 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1199,
+          "height": 1312
+        }
       ]
     },
     {
@@ -972,6 +1476,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "recognize"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_recognize_supp.webp",
+          "alt": "recognize 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
+        }
       ]
     },
     {
@@ -984,6 +1497,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "reflect"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_reflect_supp.webp",
+          "alt": "reflect 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
         }
       ]
     },
@@ -1024,6 +1546,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "reservation"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_reservation_supp.webp",
+          "alt": "reservation 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
+        }
       ]
     },
     {
@@ -1036,6 +1567,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "right"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_right_supp.webp",
+          "alt": "right 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
         }
       ]
     },
@@ -1063,6 +1603,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "secure"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解筆記補充版",
+          "image": "assets/CG_secure_supp.webp",
+          "alt": "secure 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1306,
+          "height": 1204
+        }
       ]
     },
     {
@@ -1076,6 +1625,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "sensitive"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_sensitive_supp.webp",
+          "alt": "sensitive 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
+        }
       ]
     },
     {
@@ -1088,6 +1646,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "serve"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 詳解補充版",
+          "image": "assets/CG_serve_supp.webp",
+          "alt": "serve 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1672,
+          "height": 941
         }
       ]
     },
@@ -1115,6 +1682,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "spring"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 詳解補充版",
+          "image": "assets/CG_spring_supp.webp",
+          "alt": "spring 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1672,
+          "height": 941
+        }
       ]
     },
     {
@@ -1127,6 +1703,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "stick"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_stick_supp.webp",
+          "alt": "stick 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
         }
       ]
     },
@@ -1141,6 +1726,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "strike"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 詳解補充版",
+          "image": "assets/CG_strike_supp.webp",
+          "alt": "strike 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1672,
+          "height": 941
+        }
       ]
     },
     {
@@ -1154,6 +1748,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "stroke"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_stroke_supp.webp",
+          "alt": "stroke 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
+        }
       ]
     },
     {
@@ -1166,6 +1769,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "subject"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 詳解補充版",
+          "image": "assets/CG_subject_supp.webp",
+          "alt": "subject 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1672,
+          "height": 941
         }
       ]
     },
@@ -1193,6 +1805,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "tend"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_tend_supp.webp",
+          "alt": "tend 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
+        }
       ]
     },
     {
@@ -1205,6 +1826,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "term"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_term_supp.webp",
+          "alt": "term 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
         }
       ]
     },
@@ -1219,6 +1849,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "though"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解筆記補充版",
+          "image": "assets/CG_though_supp.webp",
+          "alt": "though 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1181,
+          "height": 1331
+        }
       ]
     },
     {
@@ -1232,6 +1871,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "time"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_time_supp.webp",
+          "alt": "time 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1536,
+          "height": 1024
+        }
       ]
     },
     {
@@ -1244,6 +1892,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "tough"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解筆記補充版",
+          "image": "assets/CG_tough_supp.webp",
+          "alt": "tough 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1195,
+          "height": 1316
         }
       ]
     },
@@ -1306,6 +1963,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "vision"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解例句補充版",
+          "image": "assets/CG_vision_supp.webp",
+          "alt": "vision 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1448,
+          "height": 1086
+        }
       ]
     },
     {
@@ -1319,6 +1985,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "volume"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 詳解補充版",
+          "image": "assets/CG_volume_supp.webp",
+          "alt": "volume 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1672,
+          "height": 941
+        }
       ]
     },
     {
@@ -1331,6 +2006,15 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "withdraw"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解筆記補充版",
+          "image": "assets/CG_withdraw_supp.webp",
+          "alt": "withdraw 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1196,
+          "height": 1315
         }
       ]
     }
