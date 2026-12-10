@@ -2017,6 +2017,216 @@ window.POLYSEMY_DATA = {
           "height": 1315
         }
       ]
+    },
+    {
+      "slug": "apart",
+      "word": "apart",
+      "concept": "分開、零件與分辨",
+      "image": "assets/CG_apart_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "apart 一字多義教學圖：機器人零件與分辨用法（tell apart / fall apart / set apart）。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "apart"
+        },
+        {
+          "label": "tell apart",
+          "text": "tell apart"
+        },
+        {
+          "label": "fall apart",
+          "text": "fall apart"
+        }
+      ]
+    },
+    {
+      "slug": "attribute",
+      "word": "attribute",
+      "concept": "歸因於、特質與屬性",
+      "image": "assets/CG_attribute_16x9.webp",
+      "width": 1672,
+      "height": 941,
+      "alt": "attribute 一字多義教學圖：動詞歸因於（attribute A to B）與名詞特質、屬性。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "attribute"
+        },
+        {
+          "label": "attribute A to B",
+          "text": "attribute success to hard work"
+        }
+      ]
+    },
+    {
+      "slug": "bill",
+      "word": "bill",
+      "concept": "帳單、鈔票、法案與鳥喙",
+      "image": "assets/AG_bill_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "bill 一字多義教學圖：帳單、鈔票、法案與鳥喙。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "bill"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 ViewBoard 詳解版",
+          "image": "assets/AG_bill_16x9.webp",
+          "alt": "bill 16:9 ViewBoard 詳解版：帳單、鈔票、法案與鳥喙搭配詞例句。",
+          "width": 1672,
+          "height": 941
+        }
+      ]
+    },
+    {
+      "slug": "break-down",
+      "word": "break down",
+      "concept": "故障、崩潰與拆解",
+      "image": "assets/CG_break_down_16x9.webp",
+      "width": 1672,
+      "height": 941,
+      "alt": "break down 片語多義教學圖：機器故障、情緒崩潰與拆解分析。",
+      "pronunciation": [
+        {
+          "label": "片語發音",
+          "text": "break down"
+        }
+      ]
+    },
+    {
+      "slug": "common",
+      "word": "common",
+      "concept": "共同、常見與共有",
+      "image": "assets/CG_common_16x9.webp",
+      "width": 1672,
+      "height": 941,
+      "alt": "common 一字多義教學圖：共同的、常見的、共有的（in common / common sense）。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "common"
+        },
+        {
+          "label": "have in common",
+          "text": "have in common"
+        }
+      ]
+    },
+    {
+      "slug": "depression",
+      "word": "depression",
+      "concept": "向下壓：凹陷、憂鬱與不景氣",
+      "image": "assets/GG_depression_16x9.webp",
+      "width": 1376,
+      "height": 768,
+      "alt": "depression 一字多義教學圖：de- 向下 ＋ press 壓，延伸出凹陷、憂鬱與經濟不景氣。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "depression"
+        }
+      ]
+    },
+    {
+      "slug": "organ",
+      "word": "organ",
+      "concept": "字根 organ：從器官到組織",
+      "image": "assets/CG_organ_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "organ 字根教學圖：器官、機構到組織（organ / organize / organization）。",
+      "pronunciation": [
+        {
+          "label": "organ",
+          "text": "organ"
+        },
+        {
+          "label": "organize",
+          "text": "organize"
+        },
+        {
+          "label": "organization",
+          "text": "organization"
+        }
+      ]
+    },
+    {
+      "slug": "relate",
+      "word": "relate",
+      "concept": "連起關聯、敘述與感同身受",
+      "image": "assets/CG_relate_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "relate 一字多義教學圖：把兩件事連起來（關聯、敘述與感同身受）。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "relate"
+        },
+        {
+          "label": "relate to",
+          "text": "relate to"
+        }
+      ]
+    },
+    {
+      "slug": "stat",
+      "word": "stat",
+      "concept": "字根 stat：站立、狀態與統計",
+      "image": "assets/GG_stat_43.webp",
+      "width": 1402,
+      "height": 1122,
+      "alt": "stat 字根教學圖：站立核心概念延伸至 status、state、station、statistics。",
+      "pronunciation": [
+        {
+          "label": "status",
+          "text": "status"
+        },
+        {
+          "label": "state",
+          "text": "state"
+        },
+        {
+          "label": "statistics",
+          "text": "statistics"
+        }
+      ]
+    },
+    {
+      "slug": "take-place",
+      "word": "take place",
+      "concept": "佔據位置 → 發生、舉行",
+      "image": "assets/AG_take_place_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "take place 片語教學圖：佔據某個時間與地點的位置，即發生、舉行。",
+      "pronunciation": [
+        {
+          "label": "片語發音",
+          "text": "take place"
+        }
+      ]
+    },
+    {
+      "slug": "will",
+      "word": "will",
+      "concept": "意志、遺囑與將要",
+      "image": "assets/CG_will_16x9.webp",
+      "width": 1672,
+      "height": 941,
+      "alt": "will 一字多義教學圖：意志、決心、遺囑與助動詞將要。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "will"
+        }
+      ]
     }
   ],
   "comparisons": [
@@ -2025,6 +2235,8 @@ window.POLYSEMY_DATA = {
       "title": "mind vs. heart",
       "description": "想法與感受，放在一起看。",
       "image": "assets/Codex_mind_vs_heart_43.webp",
+      "width": 1448,
+      "height": 1086,
       "alt": "mind 與 heart 比較圖：mind 偏向想法、記憶、決定；heart 偏向心臟、情感、關懷。",
       "relatedWord": "mind",
       "pronunciation": [
@@ -2035,6 +2247,117 @@ window.POLYSEMY_DATA = {
         {
           "label": "聽 heart",
           "text": "heart"
+        }
+      ]
+    },
+    {
+      "slug": "adapt-adopt-adept",
+      "title": "adapt / adopt / adept",
+      "description": "三兄弟不搞混：適應（改變自己）、採用領養（接受進來）、熟練內行（專家級）。",
+      "image": "assets/CG_adapt_adopt_adept.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "adapt、adopt、adept 易混淆字比較圖：字形拆解、圖像記憶與例句口訣。",
+      "pronunciation": [
+        {
+          "label": "聽 adapt",
+          "text": "adapt"
+        },
+        {
+          "label": "聽 adopt",
+          "text": "adopt"
+        },
+        {
+          "label": "聽 adept",
+          "text": "adept"
+        }
+      ]
+    },
+    {
+      "slug": "raise-rise-arise-arouse",
+      "title": "raise / rise / arise / arouse",
+      "description": "都是「向上」：raise、arouse 為他動（有人出力）；rise、arise 為自動（自己升起／浮現）。",
+      "image": "assets/CG_raise_rise_arise_arouse.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": "raise、rise、arise、arouse 易混淆字比較圖：及物與不及物差別、常見搭配與總結例句。",
+      "pronunciation": [
+        {
+          "label": "聽 raise",
+          "text": "raise"
+        },
+        {
+          "label": "聽 rise",
+          "text": "rise"
+        },
+        {
+          "label": "聽 arise",
+          "text": "arise"
+        },
+        {
+          "label": "聽 arouse",
+          "text": "arouse"
+        }
+      ]
+    },
+    {
+      "slug": "financial-economic",
+      "title": "financial vs. economic",
+      "description": "核心判斷「誰的錢」：financial 偏向個人／公司的財務；economic 偏向社會／國家的經濟。",
+      "image": "assets/CG_financial_economic.webp",
+      "width": 1198,
+      "height": 1313,
+      "alt": "financial 與 economic 易混淆字比較圖：小範圍個人公司財務與大範圍國家社會經濟。",
+      "pronunciation": [
+        {
+          "label": "聽 financial",
+          "text": "financial"
+        },
+        {
+          "label": "聽 economic",
+          "text": "economic"
+        },
+        {
+          "label": "聽 economical",
+          "text": "economical"
+        }
+      ]
+    },
+    {
+      "slug": "electronic-electric",
+      "title": "electronic vs. electric",
+      "description": "核心判斷「有沒有腦」：electronic 有晶片會控制（電子）；electric 靠電力運轉（電力）。",
+      "image": "assets/CG_electronic_electric.webp",
+      "width": 1216,
+      "height": 1294,
+      "alt": "electronic 與 electric 易混淆字比較圖：電子資訊裝置與電力驅動設備辨析。",
+      "pronunciation": [
+        {
+          "label": "聽 electronic",
+          "text": "electronic"
+        },
+        {
+          "label": "聽 electric",
+          "text": "electric"
+        }
+      ]
+    },
+    {
+      "slug": "officer-official",
+      "title": "officer vs. official",
+      "description": "角色焦點比較：officer 在組織中執行職務（做事）；official 代表政府或機構的公權力。",
+      "image": "assets/CG_officer_official.webp",
+      "width": 1672,
+      "height": 941,
+      "alt": "officer 與 official 易混淆字比較圖：執行職務與代表公權力及統測常考重點。",
+      "pronunciation": [
+        {
+          "label": "聽 officer",
+          "text": "officer"
+        },
+        {
+          "label": "聽 official",
+          "text": "official"
         }
       ]
     }

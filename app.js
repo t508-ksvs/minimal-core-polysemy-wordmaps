@@ -44,11 +44,54 @@
     );
   }
 
+  function filteredComparisons() {
+    if (!searchText) return [];
+    return comparisons.filter((item) => {
+      const pronText = Array.isArray(item.pronunciation)
+        ? item.pronunciation.map((entry) => entry.text).join(" ")
+        : "";
+      return (
+        item.title.toLocaleLowerCase("en").includes(searchText) ||
+        (item.description || "").toLocaleLowerCase().includes(searchText) ||
+        pronText.toLocaleLowerCase("en").includes(searchText)
+      );
+    });
+  }
+
+  function renderComparisonCard(item) {
+    return `
+      <article class="compare-card">
+        <div class="compare-card-head">
+          <span class="compare-tag">易混淆・比較</span>
+          <h3>${escapeHtml(item.title)}</h3>
+          <p>${escapeHtml(item.description)}</p>
+        </div>
+        <a class="card-link" href="#compare/${encodeURIComponent(item.slug)}" aria-label="查看 ${escapeHtml(item.title)} 比較圖">查看比較圖 <span aria-hidden="true">↗</span></a>
+      </article>
+    `;
+  }
+
   function renderGroups() {
     const filtered = filteredWords();
+    const matchedCompares = filteredComparisons();
     const count = document.getElementById("result-count");
-    if (count) count.textContent = `找到 ${filtered.length} 個單字`;
-    if (!filtered.length) return '<p class="empty-state">沒有找到符合的單字，試試其他關鍵字。</p>';
+    if (count) {
+      count.textContent = matchedCompares.length
+        ? `找到 ${filtered.length} 個單字、${matchedCompares.length} 組易混淆／比較字圖`
+        : `找到 ${filtered.length} 個單字`;
+    }
+    if (!filtered.length && !matchedCompares.length) {
+      return '<p class="empty-state">沒有找到符合的單字或比較字圖，試試其他關鍵字。</p>';
+    }
+
+    const compareBlock = matchedCompares.length
+      ? `
+        <section class="compare-search-section" aria-labelledby="compare-search-heading">
+          <h3 class="letter-header compare-search-header" id="compare-search-heading"><span>⚖</span><strong>符合的易混淆字・比較字圖</strong></h3>
+          <div class="compare-grid">${matchedCompares.map(renderComparisonCard).join("")}</div>
+        </section>
+      `
+      : "";
 
     const groups = new Map();
     for (const item of filtered) {
@@ -56,7 +99,7 @@
       if (!groups.has(letter)) groups.set(letter, []);
       groups.get(letter).push(item);
     }
-    return [...groups.entries()].map(([letter, items]) => `
+    const wordBlocks = [...groups.entries()].map(([letter, items]) => `
       <section class="letter-section" id="letter-${escapeHtml(letter)}" aria-labelledby="heading-${escapeHtml(letter)}">
         <h3 class="letter-header" id="heading-${escapeHtml(letter)}"><span>${escapeHtml(letter)}</span><button type="button" class="top-button" data-top>回到頂端 ↑</button></h3>
         <div class="word-grid">
@@ -72,6 +115,8 @@
         </div>
       </section>
     `).join("");
+
+    return compareBlock + wordBlocks;
   }
 
   function renderHome() {
@@ -81,7 +126,7 @@
         <div>
           <p class="eyebrow">Visual vocabulary · Polysemy</p>
           <h1 id="hero-title">一個核心畫面，<br><em>看懂</em>多個意思。</h1>
-          <p class="hero-lead">從 A–Z 索引找到單字，先聽發音，再打開張老師的字圖。把不同用法連回同一個核心概念。</p>
+          <p class="hero-lead">從 A–Z 索引與易混淆字專區找到單字、片語，先聽發音，再打開張老師的字圖。把不同用法連回同一個核心概念。</p>
         </div>
         <div class="hero-art" aria-hidden="true"><span>A<small>ONE WORD</small></span></div>
       </section>
@@ -91,24 +136,33 @@
       </section>
       <section class="index-panel" aria-labelledby="index-title">
         <div class="index-heading"><h2 id="index-title">單字索引</h2><span id="result-count" class="result-count"></span></div>
-        <label class="search-label" for="word-search">搜尋單字</label>
+        <label class="search-label" for="word-search">搜尋單字、片語或易混淆字</label>
         <div class="search-wrap">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg>
-          <input id="word-search" class="search-input" type="search" autocomplete="off" placeholder="輸入單字，例如 frame" value="${escapeHtml(searchText)}">
+          <input id="word-search" class="search-input" type="search" autocomplete="off" placeholder="輸入單字、片語或易混淆字，例如 frame、take place、adopt" value="${escapeHtml(searchText)}">
         </div>
         <p class="alpha-heading">依字母快速找字</p>
-        <nav class="alphabet" aria-label="單字字母索引">
+        <nav class="alphabet" aria-label="單字字母與比較專區索引">
           ${letters.map((letter) => `<button class="letter-chip" type="button" data-letter="${escapeHtml(letter)}">${escapeHtml(letter)}</button>`).join("")}
+          <button class="letter-chip compare-chip" type="button" data-jump-compare>⚖ 易混淆字・比較 (${comparisons.length})</button>
         </nav>
         <div id="word-groups" class="word-groups">${renderGroups()}</div>
       </section>
-      <section class="extras-panel" aria-labelledby="extras-title">
-        <div><p class="eyebrow">延伸學習</p><h2 id="extras-title">比較字圖</h2><p>把相關單字放在一起看。</p></div>
-        ${comparisons.map((item) => `<a class="extra-link" href="#compare/${encodeURIComponent(item.slug)}">${escapeHtml(item.title)} <span aria-hidden="true">↗</span></a>`).join("")}
+      <section class="extras-panel" id="compare-section" aria-labelledby="extras-title">
+        <div class="extras-head">
+          <div><p class="eyebrow">CONFUSABLE WORDS &amp; COMPARISONS</p><h2 id="extras-title">易混淆字・比較字圖</h2><p>把容易搞混或相關的單字放在一起看，點卡片可聽發音並放大比較圖。</p></div>
+          <button type="button" class="top-button" data-top>回到頂端 ↑</button>
+        </div>
+        <div class="compare-grid">
+          ${comparisons.map(renderComparisonCard).join("")}
+        </div>
       </section>
     `;
     const count = document.getElementById("result-count");
-    count.textContent = `找到 ${filteredWords().length} 個單字`;
+    const matchedCompares = filteredComparisons();
+    count.textContent = matchedCompares.length
+      ? `找到 ${filteredWords().length} 個單字、${matchedCompares.length} 組易混淆／比較字圖`
+      : `找到 ${filteredWords().length} 個單字`;
     updateAlphabetAvailability();
   }
 
@@ -236,6 +290,11 @@
     const letterButton = target.closest("[data-letter]");
     if (letterButton) {
       document.getElementById(`letter-${letterButton.dataset.letter}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
+
+    if (target.closest("[data-jump-compare]")) {
+      document.getElementById("compare-section")?.scrollIntoView({ behavior: "smooth", block: "start" });
       return;
     }
 
