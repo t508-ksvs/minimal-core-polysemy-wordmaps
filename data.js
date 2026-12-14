@@ -955,6 +955,28 @@ window.POLYSEMY_DATA = {
       ]
     },
     {
+      "slug": "happen",
+      "word": "happen",
+      "concept": "憑機運自然降臨（未經安排）",
+      "image": "assets/AG_happen_43.webp",
+      "alt": "happen 一字多義教學圖（4:3 極簡字根版）：發生出現、碰巧恰巧、委婉提問與偶然發現。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "happen"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 ViewBoard 放射狀詳細版",
+          "image": "assets/AG_happen_16x9.webp",
+          "alt": "happen 16:9 放射狀詳細教學圖：含命運骰子流星核心、四象限句型例句、hap 字根家族與無被動警示。",
+          "width": 1672,
+          "height": 941
+        }
+      ]
+    },
+    {
       "slug": "heart",
       "word": "heart",
       "concept": "",
