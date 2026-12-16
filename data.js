@@ -388,6 +388,70 @@ window.POLYSEMY_DATA = {
       ]
     },
     {
+      "slug": "content",
+      "word": "content",
+      "concept": "杯裡裝了什麼？裝得剛好就滿足了（n. 內容 /ˈkɑːntent/；adj. 滿意的 /kənˈtent/）",
+      "image": "assets/CG_content_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "content 一字多義教學圖（4:3 雙音標極簡版）：n. 內容含量（table of contents、sugar content）與 adj. 滿意滿足（be content with）。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "content"
+        },
+        {
+          "label": "名詞搭配 /ˈkɑːntent/",
+          "text": "table of contents"
+        },
+        {
+          "label": "形容詞搭配 /kənˈtent/",
+          "text": "be content with life"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 ViewBoard 詳解版",
+          "image": "assets/CG_content_16x9.webp",
+          "alt": "content 16:9 ViewBoard 詳解教學圖：含 con- + ten 字源、雙音標對照與完整中英例句。",
+          "width": 1672,
+          "height": 941
+        }
+      ]
+    },
+    {
+      "slug": "contest",
+      "word": "contest",
+      "concept": "con- 一起 + test 作證 → 雙方同場較勁（n. 比賽 /ˈkɑːntest/；v. 角逐、異議 /kənˈtest/）",
+      "image": "assets/CG_contest_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "contest 一字多義教學圖（4:3 雙音標極簡版）：n. 演講比賽（speech contest）、v. 角逐議席與對決定提出異議（contest a decision）。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "contest"
+        },
+        {
+          "label": "名詞搭配 /ˈkɑːntest/",
+          "text": "speech contest"
+        },
+        {
+          "label": "動詞搭配 /kənˈtest/",
+          "text": "contest a decision"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 ViewBoard 詳解版",
+          "image": "assets/CG_contest_16x9.webp",
+          "alt": "contest 16:9 ViewBoard 詳解教學圖：含 con- + test 字源、前重名後重動記憶法、contestant 與完整例句。",
+          "width": 1672,
+          "height": 941
+        }
+      ]
+    },
+    {
       "slug": "contain",
       "word": "contain",
       "concept": "",
@@ -403,13 +467,32 @@ window.POLYSEMY_DATA = {
     {
       "slug": "contract",
       "word": "contract",
-      "concept": "",
-      "image": "assets/Codex_contract_43.webp",
-      "alt": "contract 一字多義教學圖。",
+      "concept": "con- 一起 + tract 拉 → 兩端拉在一起（n. 合約 /ˈkɑːntrækt/；v. 收縮、感染 /kənˈtrækt/）",
+      "image": "assets/CG_contract_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "contract 一字多義教學圖（4:3 雙音標極簡版）：簽合約、簽約造橋、肌肉收縮與感染疾病，標示前重名後重動與 contractor。",
       "pronunciation": [
         {
           "label": "單字發音",
           "text": "contract"
+        },
+        {
+          "label": "名詞搭配 /ˈkɑːntrækt/",
+          "text": "sign a contract"
+        },
+        {
+          "label": "動詞搭配 /kənˈtrækt/",
+          "text": "muscles contract"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 ViewBoard 詳解版",
+          "image": "assets/CG_contract_16x9.webp",
+          "alt": "contract 16:9 ViewBoard 詳解教學圖：含 con- + tract 拔河拉近意象、四情境完整例句與雙音標記憶提示。",
+          "width": 1672,
+          "height": 941
         }
       ]
     },
@@ -590,6 +673,38 @@ window.POLYSEMY_DATA = {
       ]
     },
     {
+      "slug": "desert",
+      "word": "desert",
+      "concept": "de- 離開 + serere 連結 → 人離開留下荒涼（n. 沙漠 /ˈdezərt/；v. 遺棄 /dɪˈzɜːrt/）",
+      "image": "assets/CG_desert_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "desert 一字多義教學圖（4:3 雙音標極簡版）：n. 沙漠（in the desert）、v. 遺棄家人與擅離崗位，並對比 dessert 甜點。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "desert"
+        },
+        {
+          "label": "名詞搭配 /ˈdezərt/",
+          "text": "in the desert"
+        },
+        {
+          "label": "動詞搭配 /dɪˈzɜːrt/",
+          "text": "desert his family"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 ViewBoard 詳解版",
+          "image": "assets/CG_desert_16x9.webp",
+          "alt": "desert 16:9 ViewBoard 詳解教學圖：含 de- + serere 字源、desert vs. dessert 辨析、雙音標與完整例句。",
+          "width": 1672,
+          "height": 941
+        }
+      ]
+    },
+    {
       "slug": "domestic",
       "word": "domestic",
       "concept": "",
@@ -652,6 +767,38 @@ window.POLYSEMY_DATA = {
           "alt": "due 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
           "width": 1024,
           "height": 1536
+        }
+      ]
+    },
+    {
+      "slug": "excuse",
+      "word": "excuse",
+      "concept": "ex- 向外 + causa 理由 → 提出理由請求諒解或免除（n. 藉口 /s/；v. 原諒 /z/）",
+      "image": "assets/CG_excuse_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "excuse 一字多義教學圖（4:3 雙音標極簡版）：n. 藉口（a poor excuse）、v. 原諒（Excuse me）與獲准免除（be excused from class）。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "excuse"
+        },
+        {
+          "label": "名詞尾音 /s/",
+          "text": "a poor excuse"
+        },
+        {
+          "label": "動詞尾音 /z/",
+          "text": "Excuse me."
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 ViewBoard 詳解版",
+          "image": "assets/CG_excuse_16x9.webp",
+          "alt": "excuse 16:9 ViewBoard 詳解教學圖：含 ex- + causa 字源故事、名詞 /s/ 與動詞 /z/ 尾音差異及完整例句。",
+          "width": 1672,
+          "height": 941
         }
       ]
     },
@@ -1140,6 +1287,38 @@ window.POLYSEMY_DATA = {
       ]
     },
     {
+      "slug": "lead",
+      "word": "lead",
+      "concept": "走在前面，帶出方向（v./n. 帶領領先 /liːd/；同形異音 n. 鉛 /led/）",
+      "image": "assets/CG_lead_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "lead 一字多義教學圖（4:3 同形異音極簡版）：帶領團隊、導致成功、取得領先（/liːd/）、三態 lead-led-led 與鉛管（/led/）。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "lead"
+        },
+        {
+          "label": "帶領 /liːd/",
+          "text": "lead a team"
+        },
+        {
+          "label": "鉛 /led/",
+          "text": "a lead pipe"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 ViewBoard 詳解版",
+          "image": "assets/CG_lead_16x9.webp",
+          "alt": "lead 16:9 ViewBoard 詳解教學圖：古英語 lædan 字源、四情境完整例句、三態變化與金屬鉛 /led/ 對照。",
+          "width": 1671,
+          "height": 941
+        }
+      ]
+    },
+    {
       "slug": "lie",
       "word": "lie",
       "concept": "",
@@ -1257,20 +1436,30 @@ window.POLYSEMY_DATA = {
     {
       "slug": "object",
       "word": "object",
-      "concept": "",
-      "image": "assets/Codex_object_43.webp",
-      "alt": "object 一字多義教學圖。",
+      "concept": "ob- 朝向對立 + ject 投擲 → 擺到面前或迎面提出異議（n. 物體目的 /ˈɑːbdʒekt/；v. 反對 /əbˈdʒekt/）",
+      "image": "assets/CG_object_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "object 一字多義教學圖（4:3 雙音標極簡版）：發光物體、遊戲目的、反對計畫（object to + N/V-ing）與前重名後重動標示。",
       "pronunciation": [
         {
           "label": "單字發音",
           "text": "object"
+        },
+        {
+          "label": "名詞搭配 /ˈɑːbdʒekt/",
+          "text": "a bright object"
+        },
+        {
+          "label": "動詞搭配 /əbˈdʒekt/",
+          "text": "object to the plan"
         }
       ],
       "extraImages": [
         {
-          "label": "16:9 詳解補充版",
-          "image": "assets/CG_object_supp.webp",
-          "alt": "object 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "label": "16:9 ViewBoard 詳解版",
+          "image": "assets/CG_object_16x9.webp",
+          "alt": "object 16:9 ViewBoard 詳解教學圖：含 ob- + ject 字源、三情境完整例句、雙音標與 reject/project 關聯詞。",
           "width": 1672,
           "height": 941
         }
@@ -1466,6 +1655,70 @@ window.POLYSEMY_DATA = {
       ]
     },
     {
+      "slug": "produce",
+      "word": "produce",
+      "concept": "pro- 向前 + duc 引導 → 把成果帶出來（v. 生產 /prəˈduːs/；n. 農產品 /ˈprɑːduːs/）",
+      "image": "assets/CG_produce_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "produce 一字多義教學圖（4:3 雙音標極簡版）：v. 製造汽車、產生成果與 n. 新鮮農產品（不可數），標示前重名後重動。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "produce"
+        },
+        {
+          "label": "動詞搭配 /prəˈduːs/",
+          "text": "produce cars"
+        },
+        {
+          "label": "名詞搭配 /ˈprɑːduːs/",
+          "text": "fresh produce"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 ViewBoard 詳解版",
+          "image": "assets/CG_produce_16x9.webp",
+          "alt": "produce 16:9 ViewBoard 詳解教學圖：含 pro- + duc 字源、生產線到市集三情境完整例句、不可數提醒與字族。",
+          "width": 1672,
+          "height": 941
+        }
+      ]
+    },
+    {
+      "slug": "promise",
+      "word": "promise",
+      "concept": "pro- 向前 + miss 送出 → 把承諾送向未來（承諾、潛力、預示；名動同音 /ˈprɑːmɪs/）",
+      "image": "assets/CG_promise_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "promise 一字多義教學圖（4:3 極簡版）：答應幫忙（promise to + V）、展現潛力（show promise）與預示好天氣，名動同音 /ˈprɑːmɪs/。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "promise"
+        },
+        {
+          "label": "動詞搭配",
+          "text": "promise to help"
+        },
+        {
+          "label": "名詞搭配",
+          "text": "show promise"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 ViewBoard 詳解版",
+          "image": "assets/CG_promise_16x9.webp",
+          "alt": "promise 16:9 ViewBoard 詳解教學圖：含 pro- + mittere 字源、三情境完整例句、compromise 關聯詞與尾音 /s/ 提醒。",
+          "width": 1672,
+          "height": 941
+        }
+      ]
+    },
+    {
       "slug": "rather",
       "word": "rather",
       "concept": "",
@@ -1576,6 +1829,38 @@ window.POLYSEMY_DATA = {
           "alt": "reservation 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
           "width": 1448,
           "height": 1086
+        }
+      ]
+    },
+    {
+      "slug": "resume",
+      "word": "resume",
+      "concept": "re- 再次 + sumere 拿起 → 把中斷的事重新接起來（v. 繼續 /rɪˈzuːm/；n. 履歷表 résumé /ˈrezəmeɪ/）",
+      "image": "assets/CG_resume_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "resume 一字多義教學圖（4:3 雙音標極簡版）：繼續工作（resume work）、回到座位（resume your seat）與寄履歷表（résumé）。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "resume"
+        },
+        {
+          "label": "動詞兩音節 /rɪˈzuːm/",
+          "text": "resume work"
+        },
+        {
+          "label": "名詞三音節 /ˈrezəmeɪ/",
+          "text": "send a résumé"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 ViewBoard 詳解版",
+          "image": "assets/CG_resume_16x9.webp",
+          "alt": "resume / résumé 16:9 ViewBoard 詳解教學圖：含 re- + sumere 字源、三情境完整例句與兩音節／三音節發音對照。",
+          "width": 1672,
+          "height": 941
         }
       ]
     },
@@ -2109,15 +2394,32 @@ window.POLYSEMY_DATA = {
     {
       "slug": "break-down",
       "word": "break down",
-      "concept": "故障、崩潰與拆解",
-      "image": "assets/CG_break_down_16x9.webp",
-      "width": 1672,
-      "height": 941,
-      "alt": "break down 片語多義教學圖：機器故障、情緒崩潰與拆解分析。",
+      "concept": "原本連在一起，現在分開了 → 故障、崩潰、破裂、拆解",
+      "image": "assets/CG_breakdown_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "break down 動詞片語多義教學圖（4:3 極簡版）：車子故障、情緒崩潰、談判破裂與拆解費用。",
       "pronunciation": [
         {
           "label": "片語發音",
           "text": "break down"
+        },
+        {
+          "label": "故障搭配",
+          "text": "the car broke down"
+        },
+        {
+          "label": "拆解搭配",
+          "text": "break down the costs"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 ViewBoard 詳解版",
+          "image": "assets/CG_break_down_16x9.webp",
+          "alt": "break down 16:9 片語多義詳解教學圖：機器故障、情緒崩潰與拆解分析。",
+          "width": 1672,
+          "height": 941
         }
       ]
     },
