@@ -771,6 +771,42 @@ window.POLYSEMY_DATA = {
       ]
     },
     {
+      "slug": "effective",
+      "word": "effective",
+      "concept": "看「結果」（命中目標、真有效）｜vs. efficient",
+      "image": "assets/AG_efficient_vs_effective_43.webp",
+      "alt": "efficient vs. effective 對比圖：effective 重結果（有效藥物、有效方法、具效益的）。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "effective"
+        },
+        {
+          "label": "聽對比 efficient",
+          "text": "efficient"
+        }
+      ],
+      "comparison": "efficient-effective"
+    },
+    {
+      "slug": "efficient",
+      "word": "efficient",
+      "concept": "看「過程」（省時、省力、不浪費）｜vs. effective",
+      "image": "assets/AG_efficient_vs_effective_43.webp",
+      "alt": "efficient vs. effective 對比圖：efficient 重過程（節能省電、高效率系統、辦事俐落）。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "efficient"
+        },
+        {
+          "label": "聽對比 effective",
+          "text": "effective"
+        }
+      ],
+      "comparison": "efficient-effective"
+    },
+    {
       "slug": "excuse",
       "word": "excuse",
       "concept": "ex- 向外 + causa 理由 → 提出理由請求諒解或免除（n. 藉口 /s/；v. 原諒 /z/）",
@@ -2682,6 +2718,26 @@ window.POLYSEMY_DATA = {
         {
           "label": "聽 official",
           "text": "official"
+        }
+      ]
+    },
+    {
+      "slug": "efficient-effective",
+      "title": "efficient vs. effective",
+      "description": "efficient 看「過程」（省時、省力、不浪費）；effective 看「結果」（命中目標、真有效）。",
+      "image": "assets/AG_efficient_vs_effective_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "efficient vs. effective 極簡對比圖：過程省時省力與結果命中目標的高頻搭配辨析。",
+      "relatedWord": "efficient",
+      "pronunciation": [
+        {
+          "label": "聽 efficient",
+          "text": "efficient"
+        },
+        {
+          "label": "聽 effective",
+          "text": "effective"
         }
       ]
     }
