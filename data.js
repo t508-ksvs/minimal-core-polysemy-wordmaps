@@ -1603,6 +1603,19 @@ window.POLYSEMY_DATA = {
       ]
     },
     {
+      "slug": "pick-up",
+      "word": "pick up",
+      "concept": "伸手把低處的人、物、知識或狀態「提起來」",
+      "image": "assets/AG_pick_up_43_v2.webp",
+      "alt": "pick up 一字多義教學圖（4:3 極簡版）：拿起領取、開車接載、自然學會與好轉加速。",
+      "pronunciation": [
+        {
+          "label": "片語發音",
+          "text": "pick up"
+        }
+      ]
+    },
+    {
       "slug": "point",
       "word": "point",
       "concept": "",
@@ -1823,13 +1836,22 @@ window.POLYSEMY_DATA = {
     {
       "slug": "regular",
       "word": "regular",
-      "concept": "",
+      "concept": "符合固定規則或一般標準的（規：時間有規、分量合規、身分合規）",
       "image": "assets/Codex_regular_43.webp",
-      "alt": "regular 一字多義教學圖。",
+      "alt": "regular 一字多義教學圖（4:3 視覺隱喻版）：規律的、一般價格原價、普通非特殊的。",
       "pronunciation": [
         {
           "label": "單字發音",
           "text": "regular"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 ViewBoard 黃金三段式詳細版",
+          "image": "assets/CG_regular_16x9.webp",
+          "alt": "regular 16:9 ViewBoard 詳細教學圖：以核心漢字「規」串起規律的、規格一般、正規正式與常客，含例句與延伸字族。",
+          "width": 1672,
+          "height": 941
         }
       ]
     },
