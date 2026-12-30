@@ -90,6 +90,36 @@ window.POLYSEMY_DATA = {
       ]
     },
     {
+      "slug": "appoint",
+      "word": "appoint",
+      "concept": "指定到某一點：任命、指定、安排；延伸 appointment（預約、約定）",
+      "image": "assets/CG_point_family_simple_43.webp",
+      "alt": "POINT 核心字根家族簡版教學圖：appoint（ap- = to + point = 點 → 任命、指定、安排）與 appointment（預約、約定）。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "appoint"
+        },
+        {
+          "label": "名詞發音",
+          "text": "appointment"
+        },
+        {
+          "label": "核心字根",
+          "text": "point"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "POINT 家族例句補充版",
+          "image": "assets/CG_point_family_examples_43.webp",
+          "alt": "POINT 核心字根家族例句教學圖：補充 appoint（They appointed him manager.）與 appointment（I have a doctor's appointment at 3.）完整例句。",
+          "width": 1448,
+          "height": 1086
+        }
+      ]
+    },
+    {
       "slug": "apply",
       "word": "apply",
       "concept": "",
@@ -701,6 +731,40 @@ window.POLYSEMY_DATA = {
           "alt": "desert 16:9 ViewBoard 詳解教學圖：含 de- + serere 字源、desert vs. dessert 辨析、雙音標與完整例句。",
           "width": 1672,
           "height": 941
+        }
+      ]
+    },
+    {
+      "slug": "disappoint",
+      "word": "disappoint",
+      "concept": "離開希望的點：使失望；延伸 disappointed、disappointing、disappointment",
+      "image": "assets/CG_point_family_simple_43.webp",
+      "alt": "POINT 核心字根家族簡版教學圖：disappoint（dis- = away + point = 點 → 離開希望的點、使失望）與 disappointed / disappointing / disappointment。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "disappoint"
+        },
+        {
+          "label": "形容詞（感到失望）",
+          "text": "disappointed"
+        },
+        {
+          "label": "形容詞（令人失望）",
+          "text": "disappointing"
+        },
+        {
+          "label": "名詞（失望）",
+          "text": "disappointment"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "POINT 家族例句補充版",
+          "image": "assets/CG_point_family_examples_43.webp",
+          "alt": "POINT 核心字根家族例句教學圖：補充 disappoint（The result disappointed me.）與字族延伸例句。",
+          "width": 1448,
+          "height": 1086
         }
       ]
     },
