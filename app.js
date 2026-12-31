@@ -19,6 +19,9 @@
 
   const words = [...data.words].sort((a, b) => a.word.localeCompare(b.word, "en"));
   const comparisons = data.comparisons;
+  const phrasalWords = words.filter((item) => item.phrasalFamily);
+  const phrasalComparisons = comparisons.filter((item) => item.phrasalFamily);
+  const phrasalTotal = phrasalWords.length + phrasalComparisons.length;
   const extraImageCount = words.reduce((sum, item) => sum + (Array.isArray(item.extraImages) ? item.extraImages.length : 0), 0);
   document.getElementById("catalog-count").textContent = `${words.length} 字 · ${words.length + comparisons.length + extraImageCount} 圖`;
 
@@ -132,7 +135,10 @@
       </section>
       <section class="source-section" aria-labelledby="source-title">
         <h2 id="source-title">參考資料</h2>
-        <p>教學概念參考：<a href="https://isbn.ncl.edu.tw/FCKEDITOR_UploadFiles/1591341900.pdf" target="_blank" rel="noopener noreferrer">《超圖解秒懂核心英單》</a>，田中茂範、中村俊佑著；劉芳英譯；語研學院，2020。</p>
+        <ul class="source-list">
+          <li><a href="https://isbn.ncl.edu.tw/FCKEDITOR_UploadFiles/1591341900.pdf" target="_blank" rel="noopener noreferrer">《超圖解秒懂核心英單》</a>，田中茂範、中村俊佑著；劉芳英譯；語研學院，2020。</li>
+          <li>《看圖、秒懂、不用錯的英文介系詞》，WIT HOUSE 著；林芳兒譯；語研學院，2016。</li>
+        </ul>
       </section>
       <section class="index-panel" aria-labelledby="index-title">
         <div class="index-heading"><h2 id="index-title">單字索引</h2><span id="result-count" class="result-count"></span></div>
@@ -144,9 +150,32 @@
         <p class="alpha-heading">依字母快速找字</p>
         <nav class="alphabet" aria-label="單字字母與比較專區索引">
           ${letters.map((letter) => `<button class="letter-chip" type="button" data-letter="${escapeHtml(letter)}">${escapeHtml(letter)}</button>`).join("")}
+          <button class="letter-chip phrasal-chip" type="button" data-jump-phrasal>🧩 動詞片語・介副詞 (${phrasalTotal})</button>
           <button class="letter-chip compare-chip" type="button" data-jump-compare>⚖ 易混淆字・比較 (${comparisons.length})</button>
         </nav>
         <div id="word-groups" class="word-groups">${renderGroups()}</div>
+      </section>
+      <section class="phrasal-panel" id="phrasal-section" aria-labelledby="phrasal-title">
+        <div class="extras-head">
+          <div><p class="eyebrow">PHRASAL VERBS &amp; PARTICLES</p><h2 id="phrasal-title">動詞片語家族・介副詞空間對照 (${phrasalTotal})</h2><p>先看空間密碼與跨動詞對照，再用同一個核心中文字串起 20 大高頻動詞片語家族。</p></div>
+          <button type="button" class="top-button" data-top>回到頂端 ↑</button>
+        </div>
+        <h3 class="phrasal-subhead">空間密碼與跨動詞對照（${phrasalComparisons.length} 張）</h3>
+        <div class="compare-grid">
+          ${phrasalComparisons.map(renderComparisonCard).join("")}
+        </div>
+        <h3 class="phrasal-subhead">高頻動詞片語家族（${phrasalWords.length} 組）</h3>
+        <div class="phrasal-word-grid">
+          ${phrasalWords.map((item) => `
+            <article class="word-card phrasal-card">
+              <div class="card-top">
+                <div><h3>${escapeHtml(item.word)}</h3>${item.concept ? `<p>${escapeHtml(item.concept)}</p>` : ""}</div>
+                ${soundButton(item.pronunciation[0].text, "發音", "sound-button", `播放 ${item.word} 發音`)}
+              </div>
+              <a class="card-link" href="#word/${encodeURIComponent(item.slug)}" aria-label="查看 ${escapeHtml(item.word)} 片語家族圖">查看片語圖 <span aria-hidden="true">→</span></a>
+            </article>
+          `).join("")}
+        </div>
       </section>
       <section class="extras-panel" id="compare-section" aria-labelledby="extras-title">
         <div class="extras-head">
@@ -167,7 +196,7 @@
   }
 
   function updateAlphabetAvailability() {
-    document.querySelectorAll(".letter-chip").forEach((button) => {
+    document.querySelectorAll(".letter-chip[data-letter]").forEach((button) => {
       button.disabled = !document.getElementById(`letter-${button.dataset.letter}`);
     });
   }
@@ -290,6 +319,11 @@
     const letterButton = target.closest("[data-letter]");
     if (letterButton) {
       document.getElementById(`letter-${letterButton.dataset.letter}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
+
+    if (target.closest("[data-jump-phrasal]")) {
+      document.getElementById("phrasal-section")?.scrollIntoView({ behavior: "smooth", block: "start" });
       return;
     }
 

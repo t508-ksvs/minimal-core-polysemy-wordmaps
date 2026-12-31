@@ -370,7 +370,8 @@ window.POLYSEMY_DATA = {
           "width": 1152,
           "height": 864
         }
-      ]
+      ],
+      "phrasalFamily": true
     },
     {
       "slug": "break-down",
@@ -427,7 +428,8 @@ window.POLYSEMY_DATA = {
           "label": "bring back",
           "text": "bring back memories"
         }
-      ]
+      ],
+      "phrasalFamily": true
     },
     {
       "slug": "call",
@@ -452,7 +454,8 @@ window.POLYSEMY_DATA = {
           "label": "call on",
           "text": "call on a friend"
         }
-      ]
+      ],
+      "phrasalFamily": true
     },
     {
       "slug": "catch",
@@ -477,7 +480,8 @@ window.POLYSEMY_DATA = {
           "label": "catch on",
           "text": "catch on quickly"
         }
-      ]
+      ],
+      "phrasalFamily": true
     },
     {
       "slug": "charge",
@@ -524,7 +528,8 @@ window.POLYSEMY_DATA = {
           "label": "come down with",
           "text": "come down with a cold"
         }
-      ]
+      ],
+      "phrasalFamily": true
     },
     {
       "slug": "commit",
@@ -883,7 +888,8 @@ window.POLYSEMY_DATA = {
           "label": "cut in line",
           "text": "cut in line"
         }
-      ]
+      ],
+      "phrasalFamily": true
     },
     {
       "slug": "deal",
@@ -1448,7 +1454,8 @@ window.POLYSEMY_DATA = {
           "width": 1152,
           "height": 864
         }
-      ]
+      ],
+      "phrasalFamily": true
     },
     {
       "slug": "give",
@@ -1473,7 +1480,8 @@ window.POLYSEMY_DATA = {
           "label": "give way to",
           "text": "give way to new tech"
         }
-      ]
+      ],
+      "phrasalFamily": true
     },
     {
       "slug": "grow",
@@ -1521,7 +1529,8 @@ window.POLYSEMY_DATA = {
           "label": "hand over",
           "text": "hand over the keys"
         }
-      ]
+      ],
+      "phrasalFamily": true
     },
     {
       "slug": "happen",
@@ -1595,7 +1604,8 @@ window.POLYSEMY_DATA = {
           "label": "hold up",
           "text": "hold up traffic"
         }
-      ]
+      ],
+      "phrasalFamily": true
     },
     {
       "slug": "hollow",
@@ -1743,7 +1753,8 @@ window.POLYSEMY_DATA = {
           "label": "keep from",
           "text": "keep him from going"
         }
-      ]
+      ],
+      "phrasalFamily": true
     },
     {
       "slug": "last",
@@ -1848,7 +1859,8 @@ window.POLYSEMY_DATA = {
           "label": "look forward to",
           "text": "look forward to seeing you"
         }
-      ]
+      ],
+      "phrasalFamily": true
     },
     {
       "slug": "luxury",
@@ -1895,7 +1907,8 @@ window.POLYSEMY_DATA = {
           "label": "make sense",
           "text": "make sense"
         }
-      ]
+      ],
+      "phrasalFamily": true
     },
     {
       "slug": "matter",
@@ -2134,7 +2147,8 @@ window.POLYSEMY_DATA = {
           "label": "pass on to",
           "text": "pass the baton on to the next runner"
         }
-      ]
+      ],
+      "phrasalFamily": true
     },
     {
       "slug": "pick-up",
@@ -2324,7 +2338,9 @@ window.POLYSEMY_DATA = {
           "label": "put up with",
           "text": "put up with the noise"
         }
-      ]
+      ],
+      "phrasalFamily": true,
+      "comparison": "on-off"
     },
     {
       "slug": "rather",
@@ -2542,7 +2558,8 @@ window.POLYSEMY_DATA = {
           "width": 1448,
           "height": 1086
         }
-      ]
+      ],
+      "phrasalFamily": true
     },
     {
       "slug": "secure",
@@ -2633,7 +2650,8 @@ window.POLYSEMY_DATA = {
           "label": "set aside",
           "text": "set aside some money"
         }
-      ]
+      ],
+      "phrasalFamily": true
     },
     {
       "slug": "sign",
@@ -2693,7 +2711,8 @@ window.POLYSEMY_DATA = {
           "label": "stand up for",
           "text": "stand up for rights"
         }
-      ]
+      ],
+      "phrasalFamily": true
     },
     {
       "slug": "stat",
@@ -2803,6 +2822,33 @@ window.POLYSEMY_DATA = {
           "alt": "subject 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
           "width": 1672,
           "height": 941
+        }
+      ]
+    },
+    {
+      "slug": "take",
+      "word": "take",
+      "concept": "拿取 → 帶走・接手（take off / out / up / on / over）",
+      "image": "assets/CG_take_exam_43_v1.webp",
+      "alt": "TAKE 片語家族教學圖（拿取→帶走・接手）：take off / out / up / on / over。",
+      "comparison": "on-off",
+      "phrasalFamily": true,
+      "pronunciation": [
+        {
+          "label": "動詞發音",
+          "text": "take"
+        },
+        {
+          "label": "take off",
+          "text": "take off a jacket"
+        },
+        {
+          "label": "take over",
+          "text": "take over a team"
+        },
+        {
+          "label": "take up",
+          "text": "take up a hobby"
         }
       ]
     },
@@ -3003,7 +3049,8 @@ window.POLYSEMY_DATA = {
           "label": "turn to",
           "text": "turn to a teacher for help"
         }
-      ]
+      ],
+      "phrasalFamily": true
     },
     {
       "slug": "view",
@@ -3274,6 +3321,32 @@ window.POLYSEMY_DATA = {
           "label": "聽 into / out",
           "text": "turn into, turn out"
         }
+      ],
+      "phrasalFamily": true
+    },
+    {
+      "slug": "on-off",
+      "title": "ON vs. OFF（跨動詞對照）",
+      "description": "ON 接觸上 ↔ OFF 脫離・斷開：串連 turn on/off、get on/off、put on/take off 與小汽車進出提醒。",
+      "image": "assets/CG_on_off_compare_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "ON 與 OFF 跨動詞對照圖：開關接點接觸與分離、上下公車、穿脫外套與小汽車進出。",
+      "relatedWord": "take",
+      "phrasalFamily": true,
+      "pronunciation": [
+        {
+          "label": "聽 turn on / off",
+          "text": "turn on the light, turn off the light"
+        },
+        {
+          "label": "聽 get on / off",
+          "text": "get on the bus, get off the bus"
+        },
+        {
+          "label": "聽 put on / take off",
+          "text": "put on a jacket, take off a jacket"
+        }
       ]
     },
     {
@@ -3298,7 +3371,8 @@ window.POLYSEMY_DATA = {
           "label": "聽 look up to / down on",
           "text": "look up to a hero, look down on others"
         }
-      ]
+      ],
+      "phrasalFamily": true
     },
     {
       "slug": "in-out",
@@ -3322,7 +3396,8 @@ window.POLYSEMY_DATA = {
           "label": "聽 take in / out",
           "text": "take in new ideas, take out the seeds"
         }
-      ]
+      ],
+      "phrasalFamily": true
     }
   ]
 };
