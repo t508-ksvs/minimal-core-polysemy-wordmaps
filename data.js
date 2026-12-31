@@ -2083,6 +2083,7 @@ window.POLYSEMY_DATA = {
           "text": "over"
         }
       ],
+      "comparison": "particle-space-map",
       "extraImages": [
         {
           "label": "詳解例句補充版",
@@ -3322,7 +3323,17 @@ window.POLYSEMY_DATA = {
           "text": "turn into, turn out"
         }
       ],
-      "phrasalFamily": true
+      "phrasalFamily": true,
+      "indexTerms": [
+        {
+          "word": "away",
+          "concept": "遠離・移開（介副詞空間密碼總圖）"
+        },
+        {
+          "word": "into",
+          "concept": "進入內部・轉變成（介副詞空間密碼總圖）"
+        }
+      ]
     },
     {
       "slug": "on-off",
@@ -3334,6 +3345,16 @@ window.POLYSEMY_DATA = {
       "alt": "ON 與 OFF 跨動詞對照圖：開關接點接觸與分離、上下公車、穿脫外套與小汽車進出。",
       "relatedWord": "take",
       "phrasalFamily": true,
+      "indexTerms": [
+        {
+          "word": "on",
+          "concept": "接觸上・開啟（ON vs. OFF 跨動詞對照）"
+        },
+        {
+          "word": "off",
+          "concept": "脫離・斷開（ON vs. OFF 跨動詞對照）"
+        }
+      ],
       "pronunciation": [
         {
           "label": "聽 turn on / off",
@@ -3358,6 +3379,16 @@ window.POLYSEMY_DATA = {
       "height": 864,
       "alt": "UP 與 DOWN 跨動詞對照圖：音量轉大轉小、拾起與放下書、向上看尊敬與向下看輕視。",
       "relatedWord": "turn",
+      "indexTerms": [
+        {
+          "word": "up",
+          "concept": "往上・升高（UP vs. DOWN 跨動詞對照）"
+        },
+        {
+          "word": "down",
+          "concept": "往下・壓低（UP vs. DOWN 跨動詞對照）"
+        }
+      ],
       "pronunciation": [
         {
           "label": "聽 turn up / down",
@@ -3383,6 +3414,16 @@ window.POLYSEMY_DATA = {
       "height": 864,
       "alt": "IN 與 OUT 跨動詞對照圖：交作業發考卷、入住退房、吸收理解與取出去除。",
       "relatedWord": "hand",
+      "indexTerms": [
+        {
+          "word": "in",
+          "concept": "進入裡面（IN vs. OUT 跨動詞對照）"
+        },
+        {
+          "word": "out",
+          "concept": "往外出來（IN vs. OUT 跨動詞對照）"
+        }
+      ],
       "pronunciation": [
         {
           "label": "聽 hand in / out",

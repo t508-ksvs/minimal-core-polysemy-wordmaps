@@ -19,6 +19,21 @@
 
   const words = [...data.words].sort((a, b) => a.word.localeCompare(b.word, "en"));
   const comparisons = data.comparisons;
+  const particleIndexEntries = comparisons.flatMap((comp) =>
+    Array.isArray(comp.indexTerms)
+      ? comp.indexTerms.map((term) => ({
+          kind: "particle",
+          word: term.word,
+          concept: term.concept || comp.description || "",
+          slug: comp.slug,
+          pronunciation: [{ label: "單字發音", text: term.word }],
+        }))
+      : []
+  );
+  const indexEntries = [
+    ...words.map((item) => ({ ...item, kind: "word" })),
+    ...particleIndexEntries,
+  ].sort((a, b) => a.word.localeCompare(b.word, "en"));
   const phrasalWords = words.filter((item) => item.phrasalFamily);
   const phrasalComparisons = comparisons.filter((item) => item.phrasalFamily);
   const phrasalTotal = phrasalWords.length + phrasalComparisons.length;
@@ -40,11 +55,22 @@
     return `<button type="button" class="${className}" data-speak="${escapeHtml(text)}" aria-label="${escapeHtml(label)}">${volumeIcon()}<span>${escapeHtml(visibleLabel)}</span></button>`;
   }
 
-  function filteredWords() {
-    return words.filter((item) =>
+  function filteredIndexEntries() {
+    return indexEntries.filter((item) =>
       item.word.toLocaleLowerCase("en").includes(searchText) ||
-      (item.concept || "").toLocaleLowerCase().includes(searchText)
+      (item.concept || "").toLocaleLowerCase().includes(searchText) ||
+      (item.kind === "particle" && "介副詞".includes(searchText))
     );
+  }
+
+  function formatResultCount(filtered, matchedCompares) {
+    const wordCount = filtered.filter((item) => item.kind === "word").length;
+    const particleCount = filtered.length - wordCount;
+    const parts = [];
+    if (wordCount) parts.push(`${wordCount} 個單字`);
+    if (particleCount) parts.push(`${particleCount} 個介副詞`);
+    if (matchedCompares.length) parts.push(`${matchedCompares.length} 組易混淆／比較字圖`);
+    return parts.length ? `找到 ${parts.join("、")}` : "找到 0 個單字";
   }
 
   function filteredComparisons() {
@@ -75,13 +101,11 @@
   }
 
   function renderGroups() {
-    const filtered = filteredWords();
+    const filtered = filteredIndexEntries();
     const matchedCompares = filteredComparisons();
     const count = document.getElementById("result-count");
     if (count) {
-      count.textContent = matchedCompares.length
-        ? `找到 ${filtered.length} 個單字、${matchedCompares.length} 組易混淆／比較字圖`
-        : `找到 ${filtered.length} 個單字`;
+      count.textContent = formatResultCount(filtered, matchedCompares);
     }
     if (!filtered.length && !matchedCompares.length) {
       return '<p class="empty-state">沒有找到符合的單字或比較字圖，試試其他關鍵字。</p>';
@@ -106,15 +130,28 @@
       <section class="letter-section" id="letter-${escapeHtml(letter)}" aria-labelledby="heading-${escapeHtml(letter)}">
         <h3 class="letter-header" id="heading-${escapeHtml(letter)}"><span>${escapeHtml(letter)}</span><button type="button" class="top-button" data-top>回到頂端 ↑</button></h3>
         <div class="word-grid">
-          ${items.map((item) => `
-            <article class="word-card">
+          ${items.map((item) => {
+            const isParticle = item.kind === "particle";
+            const href = isParticle
+              ? `#compare/${encodeURIComponent(item.slug)}`
+              : `#word/${encodeURIComponent(item.slug)}`;
+            const linkLabel = isParticle
+              ? '查看對照圖 <span aria-hidden="true">↗</span>'
+              : '查看字圖 <span aria-hidden="true">→</span>';
+            const aria = isParticle
+              ? `查看 ${escapeHtml(item.word)} 對照圖`
+              : `查看 ${escapeHtml(item.word)} 字圖`;
+            const badge = isParticle ? '<span class="particle-tag">介副詞</span>' : "";
+            return `
+            <article class="word-card${isParticle ? " particle-index-card" : ""}">
               <div class="card-top">
-                <div><h3>${escapeHtml(item.word)}</h3>${item.concept ? `<p>${escapeHtml(item.concept)}</p>` : ""}</div>
+                <div><h3>${escapeHtml(item.word)}${badge}</h3>${item.concept ? `<p>${escapeHtml(item.concept)}</p>` : ""}</div>
                 ${soundButton(item.pronunciation[0].text, "發音", "sound-button", `播放 ${item.word} 發音`)}
               </div>
-              <a class="card-link" href="#word/${encodeURIComponent(item.slug)}" aria-label="查看 ${escapeHtml(item.word)} 字圖">查看字圖 <span aria-hidden="true">→</span></a>
+              <a class="card-link" href="${href}" aria-label="${aria}">${linkLabel}</a>
             </article>
-          `).join("")}
+          `;
+          }).join("")}
         </div>
       </section>
     `).join("");
@@ -123,7 +160,7 @@
   }
 
   function renderHome() {
-    const letters = [...new Set(words.map((item) => item.word[0].toUpperCase()))];
+    const letters = [...new Set(indexEntries.map((item) => item.word[0].toUpperCase()))];
     app.innerHTML = `
       <section class="hero" aria-labelledby="hero-title">
         <div>
@@ -189,9 +226,7 @@
     `;
     const count = document.getElementById("result-count");
     const matchedCompares = filteredComparisons();
-    count.textContent = matchedCompares.length
-      ? `找到 ${filteredWords().length} 個單字、${matchedCompares.length} 組易混淆／比較字圖`
-      : `找到 ${filteredWords().length} 個單字`;
+    count.textContent = formatResultCount(filteredIndexEntries(), matchedCompares);
     updateAlphabetAvailability();
   }
 

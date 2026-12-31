@@ -102,6 +102,8 @@ img { display: block; max-width: 100%; }
 .card-top { display: flex; gap: .8rem; align-items: flex-start; justify-content: space-between; }
 .word-card h3 { margin: 0; color: var(--blue-dark); font-size: clamp(1.45rem, 2.5vw, 2rem); letter-spacing: -.045em; }
 .word-card p { margin: .2rem 0 0; color: var(--ink-soft); font-size: .86rem; line-height: 1.5; }
+.particle-index-card { border-color: #bce4da; background: #f7fdfb; }
+.particle-tag { display: inline-block; margin-left: .45rem; padding: .12rem .5rem; border-radius: 999px; background: #dff5ee; border: 1px solid #6ec3ae; color: #0f4f42; font-size: .72rem; font-weight: 800; vertical-align: middle; letter-spacing: 0; }
 .sound-button { display: inline-flex; gap: .45rem; align-items: center; justify-content: center; min-height: 43px; padding: .58rem .85rem; border: 1px solid #b2cee4; border-radius: 12px; background: var(--sky); color: var(--blue-dark); font-weight: 800; white-space: nowrap; }
 .sound-button:hover { background: #ceeafb; }
 .sound-button svg { width: 18px; height: 18px; flex: none; }
