@@ -68,6 +68,29 @@ window.POLYSEMY_DATA = {
       ]
     },
     {
+      "slug": "apart",
+      "word": "apart",
+      "concept": "分開、零件與分辨",
+      "image": "assets/CG_apart_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "apart 一字多義教學圖：機器人零件與分辨用法（tell apart / fall apart / set apart）。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "apart"
+        },
+        {
+          "label": "tell apart",
+          "text": "tell apart"
+        },
+        {
+          "label": "fall apart",
+          "text": "fall apart"
+        }
+      ]
+    },
+    {
       "slug": "appeal",
       "word": "appeal",
       "concept": "",
@@ -86,6 +109,28 @@ window.POLYSEMY_DATA = {
           "alt": "appeal 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
           "width": 1672,
           "height": 941
+        }
+      ]
+    },
+    {
+      "slug": "apply",
+      "word": "apply",
+      "concept": "",
+      "image": "assets/Codex_apply_43.webp",
+      "alt": "apply 一字多義教學圖。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "apply"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "詳解筆記補充版",
+          "image": "assets/CG_apply_supp.webp",
+          "alt": "apply 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
+          "width": 1310,
+          "height": 1201
         }
       ]
     },
@@ -116,28 +161,6 @@ window.POLYSEMY_DATA = {
           "alt": "POINT 核心字根家族例句教學圖：補充 appoint（They appointed him manager.）與 appointment（I have a doctor's appointment at 3.）完整例句。",
           "width": 1448,
           "height": 1086
-        }
-      ]
-    },
-    {
-      "slug": "apply",
-      "word": "apply",
-      "concept": "",
-      "image": "assets/Codex_apply_43.webp",
-      "alt": "apply 一字多義教學圖。",
-      "pronunciation": [
-        {
-          "label": "單字發音",
-          "text": "apply"
-        }
-      ],
-      "extraImages": [
-        {
-          "label": "詳解筆記補充版",
-          "image": "assets/CG_apply_supp.webp",
-          "alt": "apply 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
-          "width": 1310,
-          "height": 1201
         }
       ]
     },
@@ -186,6 +209,25 @@ window.POLYSEMY_DATA = {
       ]
     },
     {
+      "slug": "attribute",
+      "word": "attribute",
+      "concept": "歸因於、特質與屬性",
+      "image": "assets/CG_attribute_16x9.webp",
+      "width": 1672,
+      "height": 941,
+      "alt": "attribute 一字多義教學圖：動詞歸因於（attribute A to B）與名詞特質、屬性。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "attribute"
+        },
+        {
+          "label": "attribute A to B",
+          "text": "attribute success to hard work"
+        }
+      ]
+    },
+    {
       "slug": "award",
       "word": "award",
       "concept": "",
@@ -217,6 +259,30 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "balance"
+        }
+      ]
+    },
+    {
+      "slug": "bill",
+      "word": "bill",
+      "concept": "帳單、鈔票、法案與鳥喙",
+      "image": "assets/AG_bill_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "bill 一字多義教學圖：帳單、鈔票、法案與鳥喙。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "bill"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 ViewBoard 詳解版",
+          "image": "assets/AG_bill_16x9.webp",
+          "alt": "bill 16:9 ViewBoard 詳解版：帳單、鈔票、法案與鳥喙搭配詞例句。",
+          "width": 1672,
+          "height": 941
         }
       ]
     },
@@ -296,6 +362,120 @@ window.POLYSEMY_DATA = {
           "alt": "break 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
           "width": 1448,
           "height": 1086
+        },
+        {
+          "label": "核心介副詞片語家族版（4:3）",
+          "image": "assets/AG_break_exam_43_v1.webp",
+          "alt": "BREAK 片語家族教學圖（核心「破」）：break down / out / into / up / through / off。",
+          "width": 1152,
+          "height": 864
+        }
+      ]
+    },
+    {
+      "slug": "break-down",
+      "word": "break down",
+      "concept": "原本連在一起，現在分開了 → 故障、崩潰、破裂、拆解",
+      "image": "assets/CG_breakdown_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "break down 動詞片語多義教學圖（4:3 極簡版）：車子故障、情緒崩潰、談判破裂與拆解費用。",
+      "pronunciation": [
+        {
+          "label": "片語發音",
+          "text": "break down"
+        },
+        {
+          "label": "故障搭配",
+          "text": "the car broke down"
+        },
+        {
+          "label": "拆解搭配",
+          "text": "break down the costs"
+        }
+      ],
+      "extraImages": [
+        {
+          "label": "16:9 ViewBoard 詳解版",
+          "image": "assets/CG_break_down_16x9.webp",
+          "alt": "break down 16:9 片語多義詳解教學圖：機器故障、情緒崩潰與拆解分析。",
+          "width": 1672,
+          "height": 941
+        }
+      ]
+    },
+    {
+      "slug": "bring",
+      "word": "bring",
+      "concept": "核心「帶」→ 從遠處帶到眼前（bring about / up / out / back / down / in）",
+      "image": "assets/CG_bring_exam_43_v1.webp",
+      "alt": "BRING 片語家族教學圖（核心「帶」）：bring about / up / out / back / down / in。",
+      "pronunciation": [
+        {
+          "label": "動詞發音",
+          "text": "bring"
+        },
+        {
+          "label": "bring about",
+          "text": "bring about change"
+        },
+        {
+          "label": "bring up",
+          "text": "bring up a child"
+        },
+        {
+          "label": "bring back",
+          "text": "bring back memories"
+        }
+      ]
+    },
+    {
+      "slug": "call",
+      "word": "call",
+      "concept": "核心「喊／叫」→ 發出呼喊與指令（call off / for / on / out）",
+      "image": "assets/CG_call_exam_43_v1.webp",
+      "alt": "CALL 片語家族教學圖（核心「喊／叫」）：call off / for / on / out。",
+      "pronunciation": [
+        {
+          "label": "動詞發音",
+          "text": "call"
+        },
+        {
+          "label": "call off",
+          "text": "call off the game"
+        },
+        {
+          "label": "call for",
+          "text": "call for action"
+        },
+        {
+          "label": "call on",
+          "text": "call on a friend"
+        }
+      ]
+    },
+    {
+      "slug": "catch",
+      "word": "catch",
+      "concept": "核心「抓／趕」→ 105 統測三大辨析（catch up with / catch up on / catch on）",
+      "image": "assets/CG_catch_exam_43_v1.webp",
+      "alt": "CATCH 三大辨析教學圖（105 統測 / EduPaper 第 04 章）：catch up with / catch up on / catch on。",
+      "pronunciation": [
+        {
+          "label": "動詞發音",
+          "text": "catch"
+        },
+        {
+          "label": "catch up with",
+          "text": "catch up with inflation"
+        },
+        {
+          "label": "catch up on",
+          "text": "catch up on some sleep"
+        },
+        {
+          "label": "catch on",
+          "text": "catch on quickly"
         }
       ]
     },
@@ -322,6 +502,31 @@ window.POLYSEMY_DATA = {
       ]
     },
     {
+      "slug": "come",
+      "word": "come",
+      "concept": "核心「來」→ 朝眼前舞台靠近（come up with / across / out / about / down with / over）",
+      "image": "assets/AG_come_exam_43_v1.webp",
+      "alt": "COME 片語家族教學圖（核心「來」）：come up with / across / out / about / down with / over。",
+      "pronunciation": [
+        {
+          "label": "動詞發音",
+          "text": "come"
+        },
+        {
+          "label": "come up with",
+          "text": "come up with an idea"
+        },
+        {
+          "label": "come across",
+          "text": "come across an old photo"
+        },
+        {
+          "label": "come down with",
+          "text": "come down with a cold"
+        }
+      ]
+    },
+    {
       "slug": "commit",
       "word": "commit",
       "concept": "",
@@ -340,6 +545,25 @@ window.POLYSEMY_DATA = {
           "alt": "commit 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
           "width": 1672,
           "height": 941
+        }
+      ]
+    },
+    {
+      "slug": "common",
+      "word": "common",
+      "concept": "共同、常見與共有",
+      "image": "assets/CG_common_16x9.webp",
+      "width": 1672,
+      "height": 941,
+      "alt": "common 一字多義教學圖：共同的、常見的、共有的（in common / common sense）。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "common"
+        },
+        {
+          "label": "have in common",
+          "text": "have in common"
         }
       ]
     },
@@ -418,6 +642,19 @@ window.POLYSEMY_DATA = {
       ]
     },
     {
+      "slug": "contain",
+      "word": "contain",
+      "concept": "",
+      "image": "assets/Codex_contain_43.webp",
+      "alt": "contain 一字多義教學圖。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "contain"
+        }
+      ]
+    },
+    {
       "slug": "content",
       "word": "content",
       "concept": "杯裡裝了什麼？裝得剛好就滿足了（n. 內容 /ˈkɑːntent/；adj. 滿意的 /kənˈtent/）",
@@ -478,19 +715,6 @@ window.POLYSEMY_DATA = {
           "alt": "contest 16:9 ViewBoard 詳解教學圖：含 con- + test 字源、前重名後重動記憶法、contestant 與完整例句。",
           "width": 1672,
           "height": 941
-        }
-      ]
-    },
-    {
-      "slug": "contain",
-      "word": "contain",
-      "concept": "",
-      "image": "assets/Codex_contain_43.webp",
-      "alt": "contain 一字多義教學圖。",
-      "pronunciation": [
-        {
-          "label": "單字發音",
-          "text": "contain"
         }
       ]
     },
@@ -637,6 +861,31 @@ window.POLYSEMY_DATA = {
       ]
     },
     {
+      "slug": "cut",
+      "word": "cut",
+      "concept": "核心「切」→ 剪斷・削減原本的連續線（cut off / down on / in / back on）",
+      "image": "assets/CG_cut_exam_43_v1.webp",
+      "alt": "CUT 片語家族教學圖（核心「切」）：cut off / down on / in / back on。",
+      "pronunciation": [
+        {
+          "label": "動詞發音",
+          "text": "cut"
+        },
+        {
+          "label": "cut off",
+          "text": "cut off the power"
+        },
+        {
+          "label": "cut down on",
+          "text": "cut down on sugar"
+        },
+        {
+          "label": "cut in line",
+          "text": "cut in line"
+        }
+      ]
+    },
+    {
       "slug": "deal",
       "word": "deal",
       "concept": "",
@@ -699,6 +948,21 @@ window.POLYSEMY_DATA = {
           "alt": "deliver 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
           "width": 1198,
           "height": 1313
+        }
+      ]
+    },
+    {
+      "slug": "depression",
+      "word": "depression",
+      "concept": "向下壓：凹陷、憂鬱與不景氣",
+      "image": "assets/GG_depression_16x9.webp",
+      "width": 1376,
+      "height": 768,
+      "alt": "depression 一字多義教學圖：de- 向下 ＋ press 壓，延伸出凹陷、憂鬱與經濟不景氣。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "depression"
         }
       ]
     },
@@ -1176,6 +1440,38 @@ window.POLYSEMY_DATA = {
           "alt": "get 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
           "width": 1672,
           "height": 941
+        },
+        {
+          "label": "核心介副詞片語家族版（4:3）",
+          "image": "assets/AG_get_exam_43_v1.webp",
+          "alt": "GET 片語家族教學圖（核心「到」）：get on・off / over / along / through / rid of / away with。",
+          "width": 1152,
+          "height": 864
+        }
+      ]
+    },
+    {
+      "slug": "give",
+      "word": "give",
+      "concept": "核心「給」→ 張手交出・釋放出去（give up / in / away / out / off / way to）",
+      "image": "assets/CG_give_exam_43_v1.webp",
+      "alt": "GIVE 片語家族教學圖（核心「給」）：give up / in / away / out / off / way to。",
+      "pronunciation": [
+        {
+          "label": "動詞發音",
+          "text": "give"
+        },
+        {
+          "label": "give up",
+          "text": "give up trying"
+        },
+        {
+          "label": "give away",
+          "text": "give away secrets"
+        },
+        {
+          "label": "give way to",
+          "text": "give way to new tech"
         }
       ]
     },
@@ -1198,6 +1494,32 @@ window.POLYSEMY_DATA = {
           "alt": "grow 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
           "width": 1672,
           "height": 941
+        }
+      ]
+    },
+    {
+      "slug": "hand",
+      "word": "hand",
+      "concept": "核心「交」→ 用雙手直接傳遞交接（hand in / out / over / down）",
+      "image": "assets/CG_hand_exam_43_v1.webp",
+      "alt": "HAND 片語家族教學圖（核心「交」）：hand in / out / over / down。",
+      "comparison": "in-out",
+      "pronunciation": [
+        {
+          "label": "動詞發音",
+          "text": "hand"
+        },
+        {
+          "label": "hand in",
+          "text": "hand in homework"
+        },
+        {
+          "label": "hand out",
+          "text": "hand out papers"
+        },
+        {
+          "label": "hand over",
+          "text": "hand over the keys"
         }
       ]
     },
@@ -1247,6 +1569,31 @@ window.POLYSEMY_DATA = {
         {
           "label": "單字發音",
           "text": "heavy"
+        }
+      ]
+    },
+    {
+      "slug": "hold",
+      "word": "hold",
+      "concept": "核心「握／抓」→ 緊握控制不鬆手（hold on to / back / up / together）",
+      "image": "assets/CG_hold_exam_43_v1.webp",
+      "alt": "HOLD 片語家族教學圖（核心「握／抓」）：hold on to / back / up / together。",
+      "pronunciation": [
+        {
+          "label": "動詞發音",
+          "text": "hold"
+        },
+        {
+          "label": "hold on to",
+          "text": "hold on to your dream"
+        },
+        {
+          "label": "hold back",
+          "text": "hold back tears"
+        },
+        {
+          "label": "hold up",
+          "text": "hold up traffic"
         }
       ]
     },
@@ -1374,6 +1721,31 @@ window.POLYSEMY_DATA = {
       ]
     },
     {
+      "slug": "keep",
+      "word": "keep",
+      "concept": "核心「守／保」→ 穩住界線與狀態（keep up with / on / out・off / keep A from B）",
+      "image": "assets/CG_keep_exam_43_v1.webp",
+      "alt": "KEEP 片語家族教學圖（核心「守／保」）：keep up with / on / out・off / keep A from B。",
+      "pronunciation": [
+        {
+          "label": "動詞發音",
+          "text": "keep"
+        },
+        {
+          "label": "keep up with",
+          "text": "keep up with the trend"
+        },
+        {
+          "label": "keep off",
+          "text": "keep off the grass"
+        },
+        {
+          "label": "keep from",
+          "text": "keep him from going"
+        }
+      ]
+    },
+    {
       "slug": "last",
       "word": "last",
       "concept": "",
@@ -1454,6 +1826,31 @@ window.POLYSEMY_DATA = {
       ]
     },
     {
+      "slug": "look",
+      "word": "look",
+      "concept": "核心「看」→ 視線移動決定意思（look for / after / into / up to / down on / forward to）",
+      "image": "assets/AG_look_exam_43_v1.webp",
+      "alt": "LOOK 片語家族教學圖（核心「看」）：look for / after / into / up to / down on / forward to。",
+      "pronunciation": [
+        {
+          "label": "動詞發音",
+          "text": "look"
+        },
+        {
+          "label": "look for",
+          "text": "look for my keys"
+        },
+        {
+          "label": "look after",
+          "text": "look after a puppy"
+        },
+        {
+          "label": "look forward to",
+          "text": "look forward to seeing you"
+        }
+      ]
+    },
+    {
       "slug": "luxury",
       "word": "luxury",
       "concept": "",
@@ -1472,6 +1869,31 @@ window.POLYSEMY_DATA = {
           "alt": "luxury 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
           "width": 1448,
           "height": 1086
+        }
+      ]
+    },
+    {
+      "slug": "make",
+      "word": "make",
+      "concept": "核心「做」→ 動手拼湊・塑造成形（make up / up for / out / into / fun of / sense）",
+      "image": "assets/CG_make_exam_43_v1.webp",
+      "alt": "MAKE 片語家族教學圖（核心「做」）：make up / up for / out / into / fun of / sense。",
+      "pronunciation": [
+        {
+          "label": "動詞發音",
+          "text": "make"
+        },
+        {
+          "label": "make up for",
+          "text": "make up for lost time"
+        },
+        {
+          "label": "make out",
+          "text": "make out the words"
+        },
+        {
+          "label": "make sense",
+          "text": "make sense"
         }
       ]
     },
@@ -1601,6 +2023,29 @@ window.POLYSEMY_DATA = {
       ]
     },
     {
+      "slug": "organ",
+      "word": "organ",
+      "concept": "字根 organ：從器官到組織",
+      "image": "assets/CG_organ_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "organ 字根教學圖：器官、機構到組織（organ / organize / organization）。",
+      "pronunciation": [
+        {
+          "label": "organ",
+          "text": "organ"
+        },
+        {
+          "label": "organize",
+          "text": "organize"
+        },
+        {
+          "label": "organization",
+          "text": "organization"
+        }
+      ]
+    },
+    {
       "slug": "organization",
       "word": "organization",
       "concept": "",
@@ -1663,6 +2108,31 @@ window.POLYSEMY_DATA = {
           "alt": "CG Part 字族教學圖：整理 part（部分零件、角色職責、分開道別）、participate、particular 與 particularly 字族延伸。",
           "width": 1672,
           "height": 941
+        }
+      ]
+    },
+    {
+      "slug": "pass",
+      "word": "pass",
+      "concept": "核心「傳／過」→ 平順通過與接力交棒（pass away / out / down / on to）",
+      "image": "assets/CG_pass_exam_43_v1.webp",
+      "alt": "PASS 片語家族教學圖（核心「傳／過」）：pass away / out / down / on to。",
+      "pronunciation": [
+        {
+          "label": "動詞發音",
+          "text": "pass"
+        },
+        {
+          "label": "pass away",
+          "text": "pass away peacefully"
+        },
+        {
+          "label": "pass out",
+          "text": "pass out handouts"
+        },
+        {
+          "label": "pass on to",
+          "text": "pass the baton on to the next runner"
         }
       ]
     },
@@ -1832,6 +2302,31 @@ window.POLYSEMY_DATA = {
       ]
     },
     {
+      "slug": "put",
+      "word": "put",
+      "concept": "伸手擺放 → 移到定位・狀態（put on / down / away / off / out / up with）",
+      "image": "assets/AG_put_exam_43_v2.webp",
+      "alt": "PUT 片語家族教學圖（伸手擺放）：put on / down / away / off / out / up with。",
+      "pronunciation": [
+        {
+          "label": "動詞發音",
+          "text": "put"
+        },
+        {
+          "label": "put off",
+          "text": "put off a meeting"
+        },
+        {
+          "label": "put out",
+          "text": "put out a fire"
+        },
+        {
+          "label": "put up with",
+          "text": "put up with the noise"
+        }
+      ]
+    },
+    {
       "slug": "rather",
       "word": "rather",
       "concept": "",
@@ -1916,6 +2411,25 @@ window.POLYSEMY_DATA = {
           "alt": "regular 16:9 ViewBoard 詳細教學圖：以核心漢字「規」串起規律的、規格一般、正規正式與常客，含例句與延伸字族。",
           "width": 1672,
           "height": 941
+        }
+      ]
+    },
+    {
+      "slug": "relate",
+      "word": "relate",
+      "concept": "連起關聯、敘述與感同身受",
+      "image": "assets/CG_relate_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "relate 一字多義教學圖：把兩件事連起來（關聯、敘述與感同身受）。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "relate"
+        },
+        {
+          "label": "relate to",
+          "text": "relate to"
         }
       ]
     },
@@ -2019,6 +2533,15 @@ window.POLYSEMY_DATA = {
           "label": "單字發音",
           "text": "run"
         }
+      ],
+      "extraImages": [
+        {
+          "label": "核心介副詞片語家族版（4:3）",
+          "image": "assets/CG_run_exam_43_v1.webp",
+          "alt": "RUN 片語家族教學圖（核心「跑」）：run out of / into / over / away / after / for。",
+          "width": 1448,
+          "height": 1086
+        }
       ]
     },
     {
@@ -2088,6 +2611,31 @@ window.POLYSEMY_DATA = {
       ]
     },
     {
+      "slug": "set",
+      "word": "set",
+      "concept": "核心「設」→ 安放定位・架好啟動（set up / off / out / aside / back / free）",
+      "image": "assets/CG_set_exam_43_v1.webp",
+      "alt": "SET 片語家族教學圖（核心「設」）：set up / off / out / aside / back / free。",
+      "pronunciation": [
+        {
+          "label": "動詞發音",
+          "text": "set"
+        },
+        {
+          "label": "set up",
+          "text": "set up a company"
+        },
+        {
+          "label": "set off",
+          "text": "set off on a trip"
+        },
+        {
+          "label": "set aside",
+          "text": "set aside some money"
+        }
+      ]
+    },
+    {
       "slug": "sign",
       "word": "sign",
       "concept": "留下看得見的記號 → 標示、預告、簽認",
@@ -2119,6 +2667,54 @@ window.POLYSEMY_DATA = {
           "alt": "spring 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
           "width": 1672,
           "height": 941
+        }
+      ]
+    },
+    {
+      "slug": "stand",
+      "word": "stand",
+      "concept": "核心「站」→ 直挺站定位置與立場（stand out / for / by / up for）",
+      "image": "assets/CG_stand_exam_43_v1.webp",
+      "alt": "STAND 片語家族教學圖（核心「站」）：stand out / for / by / up for。",
+      "pronunciation": [
+        {
+          "label": "動詞發音",
+          "text": "stand"
+        },
+        {
+          "label": "stand out",
+          "text": "stand out as the MVP"
+        },
+        {
+          "label": "stand for",
+          "text": "stand for peace"
+        },
+        {
+          "label": "stand up for",
+          "text": "stand up for rights"
+        }
+      ]
+    },
+    {
+      "slug": "stat",
+      "word": "stat",
+      "concept": "字根 stat：站立、狀態與統計",
+      "image": "assets/GG_stat_43.webp",
+      "width": 1402,
+      "height": 1122,
+      "alt": "stat 字根教學圖：站立核心概念延伸至 status、state、station、statistics。",
+      "pronunciation": [
+        {
+          "label": "status",
+          "text": "status"
+        },
+        {
+          "label": "state",
+          "text": "state"
+        },
+        {
+          "label": "statistics",
+          "text": "statistics"
         }
       ]
     },
@@ -2207,6 +2803,21 @@ window.POLYSEMY_DATA = {
           "alt": "subject 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
           "width": 1672,
           "height": 941
+        }
+      ]
+    },
+    {
+      "slug": "take-place",
+      "word": "take place",
+      "concept": "佔據位置 → 發生、舉行",
+      "image": "assets/AG_take_place_43.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "take place 片語教學圖：佔據某個時間與地點的位置，即發生、舉行。",
+      "pronunciation": [
+        {
+          "label": "片語發音",
+          "text": "take place"
         }
       ]
     },
@@ -2369,6 +2980,32 @@ window.POLYSEMY_DATA = {
       ]
     },
     {
+      "slug": "turn",
+      "word": "turn",
+      "concept": "核心「轉」→ 改變方向・設定・狀態（turn on・off / up / down / into / out / to）",
+      "image": "assets/AG_turn_exam_43_v3.webp",
+      "alt": "TURN 片語家族教學圖（核心「轉」）：turn on・off / up / down / into / out / to。",
+      "comparison": "up-down",
+      "pronunciation": [
+        {
+          "label": "動詞發音",
+          "text": "turn"
+        },
+        {
+          "label": "turn down",
+          "text": "turn down an offer"
+        },
+        {
+          "label": "turn out",
+          "text": "turn out to be fun"
+        },
+        {
+          "label": "turn to",
+          "text": "turn to a teacher for help"
+        }
+      ]
+    },
+    {
       "slug": "view",
       "word": "view",
       "concept": "",
@@ -2426,6 +3063,21 @@ window.POLYSEMY_DATA = {
       ]
     },
     {
+      "slug": "will",
+      "word": "will",
+      "concept": "意志、遺囑與將要",
+      "image": "assets/CG_will_16x9.webp",
+      "width": 1672,
+      "height": 941,
+      "alt": "will 一字多義教學圖：意志、決心、遺囑與助動詞將要。",
+      "pronunciation": [
+        {
+          "label": "單字發音",
+          "text": "will"
+        }
+      ]
+    },
+    {
       "slug": "withdraw",
       "word": "withdraw",
       "concept": "",
@@ -2444,233 +3096,6 @@ window.POLYSEMY_DATA = {
           "alt": "withdraw 詳解例句補充圖：提供完整例句、常見搭配詞與記憶脈絡。",
           "width": 1196,
           "height": 1315
-        }
-      ]
-    },
-    {
-      "slug": "apart",
-      "word": "apart",
-      "concept": "分開、零件與分辨",
-      "image": "assets/CG_apart_43.webp",
-      "width": 1448,
-      "height": 1086,
-      "alt": "apart 一字多義教學圖：機器人零件與分辨用法（tell apart / fall apart / set apart）。",
-      "pronunciation": [
-        {
-          "label": "單字發音",
-          "text": "apart"
-        },
-        {
-          "label": "tell apart",
-          "text": "tell apart"
-        },
-        {
-          "label": "fall apart",
-          "text": "fall apart"
-        }
-      ]
-    },
-    {
-      "slug": "attribute",
-      "word": "attribute",
-      "concept": "歸因於、特質與屬性",
-      "image": "assets/CG_attribute_16x9.webp",
-      "width": 1672,
-      "height": 941,
-      "alt": "attribute 一字多義教學圖：動詞歸因於（attribute A to B）與名詞特質、屬性。",
-      "pronunciation": [
-        {
-          "label": "單字發音",
-          "text": "attribute"
-        },
-        {
-          "label": "attribute A to B",
-          "text": "attribute success to hard work"
-        }
-      ]
-    },
-    {
-      "slug": "bill",
-      "word": "bill",
-      "concept": "帳單、鈔票、法案與鳥喙",
-      "image": "assets/AG_bill_43.webp",
-      "width": 1448,
-      "height": 1086,
-      "alt": "bill 一字多義教學圖：帳單、鈔票、法案與鳥喙。",
-      "pronunciation": [
-        {
-          "label": "單字發音",
-          "text": "bill"
-        }
-      ],
-      "extraImages": [
-        {
-          "label": "16:9 ViewBoard 詳解版",
-          "image": "assets/AG_bill_16x9.webp",
-          "alt": "bill 16:9 ViewBoard 詳解版：帳單、鈔票、法案與鳥喙搭配詞例句。",
-          "width": 1672,
-          "height": 941
-        }
-      ]
-    },
-    {
-      "slug": "break-down",
-      "word": "break down",
-      "concept": "原本連在一起，現在分開了 → 故障、崩潰、破裂、拆解",
-      "image": "assets/CG_breakdown_43.webp",
-      "width": 1448,
-      "height": 1086,
-      "alt": "break down 動詞片語多義教學圖（4:3 極簡版）：車子故障、情緒崩潰、談判破裂與拆解費用。",
-      "pronunciation": [
-        {
-          "label": "片語發音",
-          "text": "break down"
-        },
-        {
-          "label": "故障搭配",
-          "text": "the car broke down"
-        },
-        {
-          "label": "拆解搭配",
-          "text": "break down the costs"
-        }
-      ],
-      "extraImages": [
-        {
-          "label": "16:9 ViewBoard 詳解版",
-          "image": "assets/CG_break_down_16x9.webp",
-          "alt": "break down 16:9 片語多義詳解教學圖：機器故障、情緒崩潰與拆解分析。",
-          "width": 1672,
-          "height": 941
-        }
-      ]
-    },
-    {
-      "slug": "common",
-      "word": "common",
-      "concept": "共同、常見與共有",
-      "image": "assets/CG_common_16x9.webp",
-      "width": 1672,
-      "height": 941,
-      "alt": "common 一字多義教學圖：共同的、常見的、共有的（in common / common sense）。",
-      "pronunciation": [
-        {
-          "label": "單字發音",
-          "text": "common"
-        },
-        {
-          "label": "have in common",
-          "text": "have in common"
-        }
-      ]
-    },
-    {
-      "slug": "depression",
-      "word": "depression",
-      "concept": "向下壓：凹陷、憂鬱與不景氣",
-      "image": "assets/GG_depression_16x9.webp",
-      "width": 1376,
-      "height": 768,
-      "alt": "depression 一字多義教學圖：de- 向下 ＋ press 壓，延伸出凹陷、憂鬱與經濟不景氣。",
-      "pronunciation": [
-        {
-          "label": "單字發音",
-          "text": "depression"
-        }
-      ]
-    },
-    {
-      "slug": "organ",
-      "word": "organ",
-      "concept": "字根 organ：從器官到組織",
-      "image": "assets/CG_organ_43.webp",
-      "width": 1448,
-      "height": 1086,
-      "alt": "organ 字根教學圖：器官、機構到組織（organ / organize / organization）。",
-      "pronunciation": [
-        {
-          "label": "organ",
-          "text": "organ"
-        },
-        {
-          "label": "organize",
-          "text": "organize"
-        },
-        {
-          "label": "organization",
-          "text": "organization"
-        }
-      ]
-    },
-    {
-      "slug": "relate",
-      "word": "relate",
-      "concept": "連起關聯、敘述與感同身受",
-      "image": "assets/CG_relate_43.webp",
-      "width": 1448,
-      "height": 1086,
-      "alt": "relate 一字多義教學圖：把兩件事連起來（關聯、敘述與感同身受）。",
-      "pronunciation": [
-        {
-          "label": "單字發音",
-          "text": "relate"
-        },
-        {
-          "label": "relate to",
-          "text": "relate to"
-        }
-      ]
-    },
-    {
-      "slug": "stat",
-      "word": "stat",
-      "concept": "字根 stat：站立、狀態與統計",
-      "image": "assets/GG_stat_43.webp",
-      "width": 1402,
-      "height": 1122,
-      "alt": "stat 字根教學圖：站立核心概念延伸至 status、state、station、statistics。",
-      "pronunciation": [
-        {
-          "label": "status",
-          "text": "status"
-        },
-        {
-          "label": "state",
-          "text": "state"
-        },
-        {
-          "label": "statistics",
-          "text": "statistics"
-        }
-      ]
-    },
-    {
-      "slug": "take-place",
-      "word": "take place",
-      "concept": "佔據位置 → 發生、舉行",
-      "image": "assets/AG_take_place_43.webp",
-      "width": 1448,
-      "height": 1086,
-      "alt": "take place 片語教學圖：佔據某個時間與地點的位置，即發生、舉行。",
-      "pronunciation": [
-        {
-          "label": "片語發音",
-          "text": "take place"
-        }
-      ]
-    },
-    {
-      "slug": "will",
-      "word": "will",
-      "concept": "意志、遺囑與將要",
-      "image": "assets/CG_will_16x9.webp",
-      "width": 1672,
-      "height": 941,
-      "alt": "will 一字多義教學圖：意志、決心、遺囑與助動詞將要。",
-      "pronunciation": [
-        {
-          "label": "單字發音",
-          "text": "will"
         }
       ]
     }
@@ -2824,6 +3249,78 @@ window.POLYSEMY_DATA = {
         {
           "label": "聽 effective",
           "text": "effective"
+        }
+      ]
+    },
+    {
+      "slug": "particle-space-map",
+      "title": "介副詞空間密碼總圖（第 0 張）",
+      "description": "核心動詞 × 空間方向箭頭 ＝ 秒懂片語意思：一次掌握 up / down、on / off、in・into / out、over / away 八大空間方向。",
+      "image": "assets/AG_particle_space_map_00_43.webp",
+      "width": 1152,
+      "height": 864,
+      "alt": "第 0 張介副詞空間密碼總圖：up / down、on / off、in・into / out、over / away 八大核心空間方向對照。",
+      "relatedWord": "turn",
+      "pronunciation": [
+        {
+          "label": "聽 up / down",
+          "text": "turn up, turn down"
+        },
+        {
+          "label": "聽 on / off",
+          "text": "turn on, put off"
+        },
+        {
+          "label": "聽 into / out",
+          "text": "turn into, turn out"
+        }
+      ]
+    },
+    {
+      "slug": "up-down",
+      "title": "UP vs. DOWN（跨動詞對照）",
+      "description": "UP 往上・升高 ↔ DOWN 往下・壓低：串連 turn up/down、pick up / put down、look up to / look down on。",
+      "image": "assets/AG_up_down_compare_43_v1.webp",
+      "width": 1152,
+      "height": 864,
+      "alt": "UP 與 DOWN 跨動詞對照圖：音量轉大轉小、拾起與放下書、向上看尊敬與向下看輕視。",
+      "relatedWord": "turn",
+      "pronunciation": [
+        {
+          "label": "聽 turn up / down",
+          "text": "turn up the volume, turn down the volume"
+        },
+        {
+          "label": "聽 pick up / put down",
+          "text": "pick up the book, put down the book"
+        },
+        {
+          "label": "聽 look up to / down on",
+          "text": "look up to a hero, look down on others"
+        }
+      ]
+    },
+    {
+      "slug": "in-out",
+      "title": "IN vs. OUT（跨動詞對照）",
+      "description": "IN 進入裡面 ↔ OUT 往外出來：串連 hand in/out、check in/out、take in/out 與小汽車進出。",
+      "image": "assets/AG_in_out_compare_43_v1.webp",
+      "width": 1152,
+      "height": 864,
+      "alt": "IN 與 OUT 跨動詞對照圖：交作業發考卷、入住退房、吸收理解與取出去除。",
+      "relatedWord": "hand",
+      "pronunciation": [
+        {
+          "label": "聽 hand in / out",
+          "text": "hand in homework, hand out papers"
+        },
+        {
+          "label": "聽 check in / out",
+          "text": "check in, check out"
+        },
+        {
+          "label": "聽 take in / out",
+          "text": "take in new ideas, take out the seeds"
         }
       ]
     }
