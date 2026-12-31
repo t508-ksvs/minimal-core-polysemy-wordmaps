@@ -82,6 +82,7 @@ img { display: block; max-width: 100%; }
 .alpha-heading { margin: 1.7rem 0 .6rem; color: var(--ink-soft); font-size: .78rem; font-weight: 800; letter-spacing: .08em; }
 .alphabet { display: flex; flex-wrap: wrap; gap: .55rem; }
 .letter-chip { min-width: 43px; min-height: 43px; border: 1px solid #bdd2e2; border-radius: 12px; background: var(--sky); color: var(--blue-dark); font-size: .95rem; font-weight: 900; }
+.letter-chip[data-letter] { font-family: "Times New Roman", Times, Georgia, serif; font-size: 1.08rem; }
 .letter-chip:not(:disabled):hover { background: #cfe9f9; border-color: var(--blue); }
 .letter-chip:disabled { opacity: .38; cursor: default; background: #f0f2f2; border-color: #d9dedf; }
 .phrasal-chip { width: auto; padding: 0 .9rem; background: #dff5ee; border-color: #6ec3ae; color: #0f4f42; }
@@ -91,7 +92,7 @@ img { display: block; max-width: 100%; }
 .word-groups { display: grid; gap: 2rem; margin-top: 2.4rem; }
 .letter-section { scroll-margin-top: 1rem; }
 .letter-header { display: flex; gap: .75rem; align-items: center; margin: 0 0 .85rem; }
-.letter-header span { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; background: var(--ink); color: white; font-weight: 900; }
+.letter-header span { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; background: var(--ink); color: white; font-family: "Times New Roman", Times, Georgia, serif; font-size: 1.15rem; font-weight: 900; }
 .letter-header::after { content: ""; height: 1px; flex: 1; background: var(--line); }
 .top-button { order: 2; border: 0; background: none; color: var(--blue); font-size: .76rem; font-weight: 800; white-space: nowrap; }
 .top-button:hover { text-decoration: underline; }
