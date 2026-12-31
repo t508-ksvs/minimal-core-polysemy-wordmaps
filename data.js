@@ -26,7 +26,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "acquire",
       "word": "acquire",
-      "concept": "",
+      "concept": "ac- 朝向 + quire 尋求 → 主動尋求並「納為己有」（獲得、習得）",
       "image": "assets/Codex_acquire_43.webp",
       "alt": "acquire 一字多義教學圖。",
       "pronunciation": [
@@ -48,7 +48,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "address",
       "word": "address",
-      "concept": "",
+      "concept": "ad- 朝向 + dress 指向整理 → 對準目標（地址、演說、處理問題）",
       "image": "assets/Codex_address_43.webp",
       "alt": "address 一字多義教學圖。",
       "pronunciation": [
@@ -93,7 +93,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "appeal",
       "word": "appeal",
-      "concept": "",
+      "concept": "ap- 朝向 + pel 推 → 推向對方尋求回應（呼籲、懇求、吸引、上訴）",
       "image": "assets/Codex_appeal_43.webp",
       "alt": "appeal 一字多義教學圖。",
       "pronunciation": [
@@ -115,7 +115,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "apply",
       "word": "apply",
-      "concept": "",
+      "concept": "ap- 朝向 + ply 折疊 → 貼合放上去（申請、應用、塗抹、適用）",
       "image": "assets/Codex_apply_43.webp",
       "alt": "apply 一字多義教學圖。",
       "pronunciation": [
@@ -167,7 +167,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "article",
       "word": "article",
-      "concept": "",
+      "concept": "字根 articulus 小關節 → 獨立的一節連成整體（文章、條款、物品、冠詞）",
       "image": "assets/Codex_article_43.webp",
       "alt": "article 一字多義教學圖。",
       "pronunciation": [
@@ -189,7 +189,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "attraction",
       "word": "attraction",
-      "concept": "",
+      "concept": "at- 朝向 + tract 拉 → 把人事物朝自己拉過去（吸引力、景點、賣點）",
       "image": "assets/Codex_attraction_43.webp",
       "alt": "attraction 一字多義教學圖。",
       "pronunciation": [
@@ -230,7 +230,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "award",
       "word": "award",
-      "concept": "",
+      "concept": "經審視評定後「正式給予」的肯定、榮譽或裁定（獎項、頒發、判給）",
       "image": "assets/Codex_award_43.webp",
       "alt": "award 一字多義教學圖。",
       "pronunciation": [
@@ -302,7 +302,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "blanket",
       "word": "blanket",
-      "concept": "",
+      "concept": "像毯子一樣整片鋪開、完全覆蓋（毛毯、覆蓋層、籠罩、全面的）",
       "image": "assets/Codex_blanket_43.webp",
       "alt": "blanket 一字多義教學圖。",
       "pronunciation": [
@@ -324,7 +324,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "board",
       "word": "board",
-      "concept": "",
+      "concept": "字根 bord 桌板・長板 → 木板、登機上船、委員會／董事會、供餐",
       "image": "assets/Codex_board_43.webp",
       "alt": "board 一字多義教學圖。",
       "pronunciation": [
@@ -346,7 +346,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "break",
       "word": "break",
-      "concept": "",
+      "concept": "核心「破／斷」→ 打破完整性，使連續狀態斷裂（break down / out / into / up / through）",
       "image": "assets/Codex_break_43.webp",
       "alt": "break 一字多義教學圖。",
       "pronunciation": [
@@ -486,7 +486,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "charge",
       "word": "charge",
-      "concept": "",
+      "concept": "帶著力量或責任對準目標施加作用（充電、收費、指控、掌管、衝鋒）",
       "image": "assets/Codex_charge_43.webp",
       "alt": "charge 一字多義教學圖。",
       "pronunciation": [
@@ -534,7 +534,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "commit",
       "word": "commit",
-      "concept": "",
+      "concept": "com- 完全 + mit 送出 → 把自己完全交託出去（犯錯、承諾、投入）",
       "image": "assets/Codex_commit_43.webp",
       "alt": "commit 一字多義教學圖。",
       "pronunciation": [
@@ -575,7 +575,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "company",
       "word": "company",
-      "concept": "",
+      "concept": "com- 一起 + panis 麵包 → 聚在一起共享資源與時間的夥伴群體（公司、陪伴、賓客）",
       "image": "assets/Codex_company_43.webp",
       "alt": "company 一字多義教學圖。",
       "pronunciation": [
@@ -627,7 +627,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "consume",
       "word": "consume",
-      "concept": "",
+      "concept": "con- 完全 + sume 拿取 → 徹底用掉（消耗、消費、吃喝）",
       "image": "assets/Codex_consume_43.webp",
       "alt": "consume 一字多義教學圖。",
       "pronunciation": [
@@ -649,7 +649,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "contain",
       "word": "contain",
-      "concept": "",
+      "concept": "con- 一起 + tain 握住 → 把事物握在界線之內（包含、容納、控制）",
       "image": "assets/Codex_contain_43.webp",
       "alt": "contain 一字多義教學圖。",
       "pronunciation": [
@@ -758,7 +758,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "contribute",
       "word": "contribute",
-      "concept": "",
+      "concept": "把一份力量或資源放進大池子，共同促成結果（捐獻、貢獻、促成、投稿）",
       "image": "assets/Codex_contribute_43.webp",
       "alt": "contribute 一字多義教學圖。",
       "pronunciation": [
@@ -780,7 +780,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "cover",
       "word": "cover",
-      "concept": "",
+      "concept": "蓋住、包住、涵蓋一個範圍（覆蓋、封面、報導、支付、走過距離）",
       "image": "assets/Codex_cover_43.webp",
       "alt": "cover 一字多義教學圖。",
       "pronunciation": [
@@ -824,7 +824,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "culture",
       "word": "culture",
-      "concept": "",
+      "concept": "字根 cult- 耕作培育 → 經長期養成而形成的成果（文化、培養、涵養）",
       "image": "assets/Codex_culture_43.webp",
       "alt": "culture 一字多義教學圖。",
       "pronunciation": [
@@ -846,7 +846,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "current",
       "word": "current",
-      "concept": "",
+      "concept": "字根 curr- 跑・流動 → 流動中的東西（目前的、水流、氣流、電流）",
       "image": "assets/Codex_current_43.webp",
       "alt": "current 一字多義教學圖。",
       "pronunciation": [
@@ -894,7 +894,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "deal",
       "word": "deal",
-      "concept": "",
+      "concept": "分配與交涉 → 處理應對、發牌、交易、大量（a great deal of）",
       "image": "assets/Codex_deal_43.webp",
       "alt": "deal 一字多義教學圖。",
       "pronunciation": [
@@ -916,7 +916,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "default",
       "word": "default",
-      "concept": "",
+      "concept": "源自 fail to do（該做的沒做）→ 違約、未履行、系統預設值",
       "image": "assets/Codex_default_43.webp",
       "alt": "default 一字多義教學圖。",
       "pronunciation": [
@@ -938,7 +938,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "deliver",
       "word": "deliver",
-      "concept": "",
+      "concept": "把東西傳遞交出並送達目標（遞送、發表、接生、兌現達成）",
       "image": "assets/Codex_deliver_43.webp",
       "alt": "deliver 一字多義教學圖。",
       "pronunciation": [
@@ -1041,7 +1041,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "domestic",
       "word": "domestic",
-      "concept": "",
+      "concept": "以「家」為核心的範圍 → 家庭的、國內的、家養馴化的",
       "image": "assets/Codex_domestic_43.webp",
       "alt": "domestic 一字多義教學圖。",
       "pronunciation": [
@@ -1063,7 +1063,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "drive",
       "word": "drive",
-      "concept": "",
+      "concept": "從後方施力，把人事物推向某個方向或狀態（駕駛、驅使、推動、車道）",
       "image": "assets/Codex_drive_43.webp",
       "alt": "drive 一字多義教學圖。",
       "pronunciation": [
@@ -1085,7 +1085,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "due",
       "word": "due",
-      "concept": "",
+      "concept": "因為預期而應該到達 → 到期的、應得的、預定、因為（due to）",
       "image": "assets/Codex_due_43.webp",
       "alt": "due 一字多義教學圖。",
       "pronunciation": [
@@ -1175,7 +1175,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "exhaust",
       "word": "exhaust",
-      "concept": "",
+      "concept": "徹底抽空排出 → 耗盡、使筋疲力竭、汽車廢氣",
       "image": "assets/Codex_exhaust_43.webp",
       "alt": "exhaust 一字多義教學圖。",
       "pronunciation": [
@@ -1197,7 +1197,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "exhibit",
       "word": "exhibit",
-      "concept": "",
+      "concept": "ex- 向外 + hibit 拿著 → 拿出來展示（展覽、展現、展品）",
       "image": "assets/Codex_exhibit_43.webp",
       "alt": "exhibit 一字多義教學圖。",
       "pronunciation": [
@@ -1219,7 +1219,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "explode",
       "word": "explode",
-      "concept": "",
+      "concept": "ex- 向外 + plod 推動 → 能量瞬間積聚並猛烈向外擴散（爆炸、激增、爆發）",
       "image": "assets/Codex_explode_43.webp",
       "alt": "explode 一字多義教學圖。",
       "pronunciation": [
@@ -1241,7 +1241,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "fall",
       "word": "fall",
-      "concept": "",
+      "concept": "從高處落下、跌落 → 跌倒、下降、秋天、陷入某狀態",
       "image": "assets/Codex_fall_43.webp",
       "alt": "fall 一字多義教學圖。",
       "pronunciation": [
@@ -1263,7 +1263,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "fight",
       "word": "fight",
-      "concept": "",
+      "concept": "用力量對抗與爭取 → 打架、作戰、對抗、為理想奮鬥",
       "image": "assets/Codex_fight_43.webp",
       "alt": "fight 一字多義教學圖。",
       "pronunciation": [
@@ -1285,7 +1285,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "figure",
       "word": "figure",
-      "concept": "",
+      "concept": "字根 forma 形狀形體 → 數字、人物、身材、圖形、弄明白（figure out）",
       "image": "assets/Codex_figure_43.webp",
       "alt": "figure 一字多義教學圖。",
       "pronunciation": [
@@ -1307,7 +1307,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "firm",
       "word": "firm",
-      "concept": "",
+      "concept": "字根 fix 固定 → 穩住、不動、不軟（堅定的、結實的、公司商號）",
       "image": "assets/Codex_firm_43.webp",
       "alt": "firm 一字多義教學圖。",
       "pronunciation": [
@@ -1351,7 +1351,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "fold",
       "word": "fold",
-      "concept": "",
+      "concept": "彎曲、摺疊 → 折疊、摺痕、抱胸、倒閉收攤",
       "image": "assets/Codex_fold_43.webp",
       "alt": "fold 一字多義教學圖。",
       "pronunciation": [
@@ -1386,7 +1386,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "free",
       "word": "free",
-      "concept": "",
+      "concept": "不受束縛、沒有代價 → 自由的、空閒的、免費的、無…的（sugar-free）",
       "image": "assets/Codex_free_43.webp",
       "alt": "free 一字多義教學圖。",
       "pronunciation": [
@@ -1408,7 +1408,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "gap",
       "word": "gap",
-      "concept": "",
+      "concept": "兩個東西之間的空隙與缺口 → 縫隙、差距、代溝、空白",
       "image": "assets/Codex_gap_43.webp",
       "alt": "gap 一字多義教學圖。",
       "pronunciation": [
@@ -1430,7 +1430,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "get",
       "word": "get",
-      "concept": "",
+      "concept": "核心「移動到新終點」→ 到手、到達、進入狀態（get over / along with / through / across / rid of）",
       "image": "assets/Codex_get_43.webp",
       "alt": "get 一字多義教學圖。",
       "pronunciation": [
@@ -1486,7 +1486,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "grow",
       "word": "grow",
-      "concept": "",
+      "concept": "從小到大、從少到多向外發展 → 生長、種植、變得、增長",
       "image": "assets/Codex_grow_43.webp",
       "alt": "grow 一字多義教學圖。",
       "pronunciation": [
@@ -1557,7 +1557,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "heart",
       "word": "heart",
-      "concept": "",
+      "concept": "跳動的心臟 → 內在感受、勇氣、善意、核心重點",
       "image": "assets/Codex_heart_43.webp",
       "alt": "heart 一字多義教學圖。",
       "pronunciation": [
@@ -1610,7 +1610,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "hollow",
       "word": "hollow",
-      "concept": "",
+      "concept": "外表完整但裡面被掏空 → 中空的、空洞的、凹陷處",
       "image": "assets/Codex_hollow_43.webp",
       "alt": "hollow 一字多義教學圖。",
       "pronunciation": [
@@ -1632,7 +1632,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "identify",
       "word": "identify",
-      "concept": "",
+      "concept": "ident- 相同 + -ify 使成為 → 確認「就是同一個」（辨識、找出、認同）",
       "image": "assets/Codex_identify_43.webp",
       "alt": "identify 一字多義教學圖。",
       "pronunciation": [
@@ -1654,7 +1654,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "interest",
       "word": "interest",
-      "concept": "",
+      "concept": "inter- 在…之間 → 讓人投入心力的連結（興趣、利息、利益、股份）",
       "image": "assets/Codex_interest_43.webp",
       "alt": "interest 一字多義教學圖。",
       "pronunciation": [
@@ -1689,7 +1689,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "issue",
       "word": "issue",
-      "concept": "",
+      "concept": "ex- 向外 + ire 走 → 跑出來的東西（議題、發行、期刊期數、頒發）",
       "image": "assets/Codex_issue_43.webp",
       "alt": "issue 一字多義教學圖。",
       "pronunciation": [
@@ -1711,7 +1711,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "item",
       "word": "item",
-      "concept": "",
+      "concept": "清單或組合中的一個獨立項目 → 項目、商品、一則新聞",
       "image": "assets/Codex_item_43.webp",
       "alt": "item 一字多義教學圖。",
       "pronunciation": [
@@ -1759,7 +1759,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "last",
       "word": "last",
-      "concept": "",
+      "concept": "時間或順序走到尾端 → 最後的、上一個、持續撐下去",
       "image": "assets/Codex_last_43.webp",
       "alt": "last 一字多義教學圖。",
       "pronunciation": [
@@ -1804,7 +1804,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "lie",
       "word": "lie",
-      "concept": "",
+      "concept": "同形不同源：躺／位於（lie–lay–lain）＆ 說謊（lie–lied–lied）",
       "image": "assets/Codex_lie_43.webp",
       "alt": "lie 一字多義教學圖。",
       "pronunciation": [
@@ -1865,7 +1865,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "luxury",
       "word": "luxury",
-      "concept": "",
+      "concept": "拉丁文 luxus 過多溢出 → 超過基本需要的額外享受與舒適（奢侈品、奢華）",
       "image": "assets/Codex_luxury_43.webp",
       "alt": "luxury 一字多義教學圖。",
       "pronunciation": [
@@ -1913,7 +1913,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "matter",
       "word": "matter",
-      "concept": "",
+      "concept": "具有實質內容或重量的東西 → 物質、事情、問題、要緊重要",
       "image": "assets/Codex_matter_43.webp",
       "alt": "matter 一字多義教學圖。",
       "pronunciation": [
@@ -1949,7 +1949,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "modest",
       "word": "modest",
-      "concept": "",
+      "concept": "字根 modus 尺度分寸 → 維持在合理分寸內、不誇大不過度（謙虛的、適中的、樸素的）",
       "image": "assets/Codex_modest_43.webp",
       "alt": "modest 一字多義教學圖。",
       "pronunciation": [
@@ -2003,7 +2003,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "operate",
       "word": "operate",
-      "concept": "",
+      "concept": "拉丁文 operari 工作 → 讓機器、系統或業務運作（操作、運轉、動手術）",
       "image": "assets/Codex_operate_43.webp",
       "alt": "operate 一字多義教學圖。",
       "pronunciation": [
@@ -2016,7 +2016,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "opposite",
       "word": "opposite",
-      "concept": "",
+      "concept": "位於相對的一邊、方向或性質完全相反（對面、相反的、對立面）",
       "image": "assets/Codex_opposite_43.webp",
       "alt": "opposite 一字多義教學圖。",
       "pronunciation": [
@@ -2061,7 +2061,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "organization",
       "word": "organization",
-      "concept": "",
+      "concept": "organize + -ation → 把人事物排成能協作的整體（團體機構、組織架構）",
       "image": "assets/Codex_organization_43.webp",
       "alt": "organization 一字多義教學圖。",
       "pronunciation": [
@@ -2074,7 +2074,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "over",
       "word": "over",
-      "concept": "",
+      "concept": "從「上方越過」出發 → 在上方、跨過、結束、超過、反覆",
       "image": "assets/Codex_over_43.webp",
       "alt": "over 一字多義教學圖。",
       "pronunciation": [
@@ -2167,7 +2167,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "point",
       "word": "point",
-      "concept": "",
+      "concept": "對準一個「點」→ 尖端、重點、觀點、分數、指出",
       "image": "assets/Codex_point_43.webp",
       "alt": "point 一字多義教學圖。",
       "pronunciation": [
@@ -2189,7 +2189,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "practice",
       "word": "practice",
-      "concept": "",
+      "concept": "反覆做 → 練習、慣例做法、執業開業",
       "image": "assets/Codex_practice_43.webp",
       "alt": "practice 一字多義教學圖。",
       "pronunciation": [
@@ -2211,7 +2211,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "present",
       "word": "present",
-      "concept": "",
+      "concept": "pre- 向前 + sent 呈現 → 擺在眼前（現在的、出席的、禮物、呈現）",
       "image": "assets/Codex_present_43.webp",
       "alt": "present 一字多義教學圖。",
       "pronunciation": [
@@ -2233,7 +2233,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "pretty",
       "word": "pretty",
-      "concept": "",
+      "concept": "讓人看得舒服 → 漂亮的；程度副詞「相當、頗」",
       "image": "assets/Codex_pretty_43.webp",
       "alt": "pretty 一字多義教學圖。",
       "pronunciation": [
@@ -2346,7 +2346,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "rather",
       "word": "rather",
-      "concept": "",
+      "concept": "把心力往這邊傾斜 → 相當、寧願（would rather）、更確切地說",
       "image": "assets/Codex_rather_43.webp",
       "alt": "rather 一字多義教學圖。",
       "pronunciation": [
@@ -2368,7 +2368,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "recognize",
       "word": "recognize",
-      "concept": "",
+      "concept": "再次知道是誰 → 認出、認可肯定、官方正式承認",
       "image": "assets/Codex_recognize_43.webp",
       "alt": "recognize 一字多義教學圖。",
       "pronunciation": [
@@ -2390,7 +2390,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "reflect",
       "word": "reflect",
-      "concept": "",
+      "concept": "re- 回 + flect 彎曲折回 → 反射、反映、反省思考",
       "image": "assets/Codex_reflect_43.webp",
       "alt": "reflect 一字多義教學圖。",
       "pronunciation": [
@@ -2466,7 +2466,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "reservation",
       "word": "reservation",
-      "concept": "",
+      "concept": "re- 回 + serv 保留 → 先圈存保留下來（預約、保留態度／疑慮、保護區）",
       "image": "assets/Codex_reservation_43.webp",
       "alt": "reservation 一字多義教學圖。",
       "pronunciation": [
@@ -2520,7 +2520,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "right",
       "word": "right",
-      "concept": "",
+      "concept": "一條直線對準標準 → 正確的、右邊、權利、正好立刻",
       "image": "assets/Codex_right_43.webp",
       "alt": "right 一字多義教學圖。",
       "pronunciation": [
@@ -2542,7 +2542,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "run",
       "word": "run",
-      "concept": "",
+      "concept": "核心「跑／運轉」→ 沿路線持續向前（run out of / into / over / across / away / a business）",
       "image": "assets/Codex_run_43.webp",
       "alt": "run 一字多義教學圖。",
       "pronunciation": [
@@ -2565,7 +2565,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "secure",
       "word": "secure",
-      "concept": "",
+      "concept": "se- 沒有 + cure 擔心 → 使不需擔心、穩固（安全的、牢固的、取得確保）",
       "image": "assets/Codex_secure_43.webp",
       "alt": "secure 一字多義教學圖。",
       "pronunciation": [
@@ -2587,7 +2587,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "sensitive",
       "word": "sensitive",
-      "concept": "",
+      "concept": "字根 sens- 感覺感知 → 神經與感覺極度敏銳（敏感的、體貼的、機密的）",
       "image": "assets/Codex_sensitive_43.webp",
       "alt": "sensitive 一字多義教學圖。",
       "pronunciation": [
@@ -2609,7 +2609,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "serve",
       "word": "serve",
-      "concept": "",
+      "concept": "把人、物或功能送到需要的一方（服務、端上餐點、服役、充當）",
       "image": "assets/Codex_serve_43.webp",
       "alt": "serve 一字多義教學圖。",
       "pronunciation": [
@@ -2670,7 +2670,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "spring",
       "word": "spring",
-      "concept": "",
+      "concept": "受壓蓄力後突然彈出湧出 → 春天、泉水、彈簧、跳躍湧現",
       "image": "assets/Codex_spring_43.webp",
       "alt": "spring 一字多義教學圖。",
       "pronunciation": [
@@ -2741,7 +2741,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "stick",
       "word": "stick",
-      "concept": "",
+      "concept": "細長棒狀物；刺入黏住而不離開（樹枝棍子、黏貼、卡住、堅持）",
       "image": "assets/Codex_stick_43.webp",
       "alt": "stick 一字多義教學圖。",
       "pronunciation": [
@@ -2763,7 +2763,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "strike",
       "word": "strike",
-      "concept": "",
+      "concept": "突然有力地碰上造成衝擊 → 撞擊、罷工、劃火柴、突然想到、打動",
       "image": "assets/Codex_strike_43.webp",
       "alt": "strike 一字多義教學圖。",
       "pronunciation": [
@@ -2785,7 +2785,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "stroke",
       "word": "stroke",
-      "concept": "",
+      "concept": "一次划過、揮過或碰過的動作 → 中風、筆觸、划水、輕撫、幸運一擊",
       "image": "assets/Codex_stroke_43.webp",
       "alt": "stroke 一字多義教學圖。",
       "pronunciation": [
@@ -2807,7 +2807,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "subject",
       "word": "subject",
-      "concept": "",
+      "concept": "sub- 在下 + ject 投放 → 放在焦點或力量之下（學科、主題、受試者、易受…影響）",
       "image": "assets/Codex_subject_43.webp",
       "alt": "subject 一字多義教學圖。",
       "pronunciation": [
@@ -2871,7 +2871,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "tell",
       "word": "tell",
-      "concept": "",
+      "concept": "把知道的資訊說出來，也能指出差異（告訴、分辨 tell apart / tell from）",
       "image": "assets/Codex_tell_43.webp",
       "alt": "tell 一字多義教學圖。",
       "pronunciation": [
@@ -2884,7 +2884,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "tend",
       "word": "tend",
-      "concept": "",
+      "concept": "朝某方向延伸與注意 → 傾向（tend to）、照料看護",
       "image": "assets/Codex_tend_43.webp",
       "alt": "tend 一字多義教學圖。",
       "pronunciation": [
@@ -2906,7 +2906,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "term",
       "word": "term",
-      "concept": "",
+      "concept": "字根 terminus 界線終點 → 劃出界線的一段（學期、任期、術語、條款）",
       "image": "assets/Codex_term_43.webp",
       "alt": "term 一字多義教學圖。",
       "pronunciation": [
@@ -2928,7 +2928,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "though",
       "word": "though",
-      "concept": "",
+      "concept": "讓步與轉折 → 雖然；放句尾作副詞「不過、可是」（..., though）",
       "image": "assets/Codex_though_43.webp",
       "alt": "though 一字多義教學圖。",
       "pronunciation": [
@@ -2950,7 +2950,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "time",
       "word": "time",
-      "concept": "",
+      "concept": "時間的點、段與次數 → 時間、時代、次數倍數、計時",
       "image": "assets/Codex_time_43.webp",
       "alt": "time 一字多義教學圖。",
       "pronunciation": [
@@ -2972,7 +2972,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "tough",
       "word": "tough",
-      "concept": "",
+      "concept": "硬的不容易被改變或打敗 → 堅韌的、艱難的、棘手的、嚴格的",
       "image": "assets/Codex_tough_43.webp",
       "alt": "tough 一字多義教學圖。",
       "pronunciation": [
@@ -2994,7 +2994,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "track",
       "word": "track",
-      "concept": "",
+      "concept": "留下痕跡 → 形成路線 → 循線追蹤（跑道、鐵軌、軌跡、追蹤）",
       "image": "assets/Codex_track_43.webp",
       "alt": "track 一字多義教學圖。",
       "pronunciation": [
@@ -3056,7 +3056,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "view",
       "word": "view",
-      "concept": "",
+      "concept": "從一個位置看出去 → 看到景色（風景視野），也形成看法（觀點、看待）",
       "image": "assets/Codex_view_43.webp",
       "alt": "view 一字多義教學圖。",
       "pronunciation": [
@@ -3069,7 +3069,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "vision",
       "word": "vision",
-      "concept": "",
+      "concept": "字根 vis- 看 + -ion → 視力、視野、遠見願景、電腦視覺",
       "image": "assets/Codex_vision_43.webp",
       "alt": "vision 一字多義教學圖。",
       "pronunciation": [
@@ -3091,7 +3091,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "volume",
       "word": "volume",
-      "concept": "",
+      "concept": "卷起來的實體與空間大小 → 音量、體積容積、冊數卷數",
       "image": "assets/Codex_volume_43.webp",
       "alt": "volume 一字多義教學圖。",
       "pronunciation": [
@@ -3128,7 +3128,7 @@ window.POLYSEMY_DATA = {
     {
       "slug": "withdraw",
       "word": "withdraw",
-      "concept": "",
+      "concept": "with- 往回 + draw 拉 → 拉回來／退出（提款、撤回、退出）",
       "image": "assets/Codex_withdraw_43.webp",
       "alt": "withdraw 一字多義教學圖。",
       "pronunciation": [
